@@ -1,0 +1,3704 @@
+{
+  "product": [
+    {
+      "_id": "1",
+      "name": "Rolex Submariner",
+      "brand": "Rolex",
+      "price": 850000,
+      "discountPrice": 820000,
+      "category": "Luxury",
+      "gender": "Men",
+      "displayType": "Analog",
+      "strapColor": "Silver",
+      "caseWidth": "41mm",
+      "caseThickness": "12mm",
+      "stock": 5,
+      "rating": 4.9,
+      "reviews": 120,
+      "description": "Premium diving watch with stainless steel body.",
+      "features": [
+        "Water Resistant",
+        "Automatic",
+        "Sapphire Glass"
+      ],
+      "images": [
+        "uploads/watch1.jpg"
+      ],
+      "warranty": {
+        "type": "Manufacturer",
+        "duration": "5 Years"
+      },
+      "createdAt": "2026-03-28T10:00:00Z",
+      "waterResistance": "200m",
+      "caseAndBezelMaterial": "Stainless steel case and bezel",
+      "weight": "130g",
+      "countryOfOrigin": "Switzerland",
+      "bandMaterial": "Stainless Steel",
+      "powerSupply": "Automatic",
+      "batteryLife": "N/A"
+    },
+    {
+      "_id": "2",
+      "name": "Casio G-Shock Pro",
+      "brand": "Casio",
+      "price": 12000,
+      "discountPrice": 9999,
+      "category": "Sports",
+      "gender": "Unisex",
+      "displayType": "Digital",
+      "strapColor": "Black",
+      "caseWidth": "45mm",
+      "caseThickness": "14mm",
+      "stock": 20,
+      "rating": 4.7,
+      "reviews": 300,
+      "description": "Rugged shockproof digital watch.",
+      "features": [
+        "Shock Resistant",
+        "LED Light",
+        "Stopwatch"
+      ],
+      "images": [
+        "uploads/watch2.jpg"
+      ],
+      "warranty": {
+        "type": "Brand",
+        "duration": "2 Years"
+      },
+      "createdAt": "2026-03-28T10:00:00Z",
+      "waterResistance": "100m",
+      "caseAndBezelMaterial": "Resin case and bezel",
+      "weight": "64g",
+      "countryOfOrigin": "Japan",
+      "bandMaterial": "Resin",
+      "powerSupply": "Battery",
+      "batteryLife": "5-10 Years"
+    },
+    {
+      "_id": "3",
+      "name": "Fossil Grant Chronograph",
+      "brand": "Fossil",
+      "price": 15000,
+      "discountPrice": 13500,
+      "category": "Casual",
+      "gender": "Men",
+      "displayType": "Analog",
+      "strapColor": "Brown",
+      "caseWidth": "44mm",
+      "caseThickness": "11mm",
+      "stock": 10,
+      "rating": 4.5,
+      "reviews": 80,
+      "description": "Stylish leather strap chronograph watch.",
+      "features": [
+        "Chronograph",
+        "Quartz",
+        "Leather Strap"
+      ],
+      "images": [
+        "uploads/watch3.jpg"
+      ],
+      "warranty": {
+        "type": "Manufacturer",
+        "duration": "1 Year"
+      },
+      "createdAt": "2026-03-28T10:00:00Z",
+      "waterResistance": "30m",
+      "caseAndBezelMaterial": "Stainless steel case and bezel",
+      "weight": "62g",
+      "countryOfOrigin": "USA",
+      "bandMaterial": "Leather",
+      "powerSupply": "Battery",
+      "batteryLife": "2 Years"
+    },
+    {
+      "_id": "4",
+      "name": "Titan Edge Slim",
+      "brand": "Titan",
+      "price": 18000,
+      "discountPrice": 16000,
+      "category": "Casual",
+      "gender": "Men",
+      "displayType": "Analog",
+      "strapColor": "Black",
+      "caseWidth": "40mm",
+      "caseThickness": "8mm",
+      "stock": 15,
+      "rating": 4.6,
+      "reviews": 95,
+      "description": "Ultra slim premium watch.",
+      "features": [
+        "Slim Design",
+        "Quartz",
+        "Lightweight"
+      ],
+      "images": [
+        "uploads/watch4.jpg"
+      ],
+      "warranty": {
+        "type": "Manufacturer",
+        "duration": "2 Years"
+      },
+      "createdAt": "2026-03-28T10:00:00Z",
+      "waterResistance": "30m",
+      "caseAndBezelMaterial": "Stainless steel case with slim stainless steel bezel",
+      "weight": "50g",
+      "countryOfOrigin": "India",
+      "bandMaterial": "Leather",
+      "powerSupply": "Battery",
+      "batteryLife": "2 Years"
+    },
+    {
+      "_id": "5",
+      "name": "Seiko Automatic Diver",
+      "brand": "Seiko",
+      "price": 45000,
+      "discountPrice": 42000,
+      "category": "Luxury",
+      "gender": "Men",
+      "displayType": "Analog",
+      "strapColor": "Blue",
+      "caseWidth": "42mm",
+      "caseThickness": "13mm",
+      "stock": 8,
+      "rating": 4.8,
+      "reviews": 140,
+      "description": "Automatic diver watch with blue dial.",
+      "features": [
+        "Automatic",
+        "Water Resistant",
+        "Luminescent"
+      ],
+      "images": [
+        "uploads/watch5.jpg"
+      ],
+      "warranty": {
+        "type": "Brand",
+        "duration": "3 Years"
+      },
+      "createdAt": "2026-03-28T10:00:00Z",
+      "waterResistance": "200m",
+      "caseAndBezelMaterial": "Stainless steel case and bezel",
+      "weight": "136g",
+      "countryOfOrigin": "Japan",
+      "bandMaterial": "Leather",
+      "powerSupply": "Automatic",
+      "batteryLife": "N/A"
+    },
+    {
+      "_id": "6",
+      "name": "Timex Expedition",
+      "brand": "Timex",
+      "price": 7000,
+      "discountPrice": 6500,
+      "category": "Sports",
+      "gender": "Men",
+      "displayType": "Analog",
+      "strapColor": "Green",
+      "caseWidth": "43mm",
+      "caseThickness": "10mm",
+      "stock": 25,
+      "rating": 4.4,
+      "reviews": 210,
+      "description": "Outdoor rugged analog watch.",
+      "features": [
+        "Indiglo Light",
+        "Durable",
+        "Water Resistant"
+      ],
+      "images": [
+        "uploads/watch6.jpg"
+      ],
+      "warranty": {
+        "type": "Brand",
+        "duration": "1 Year"
+      },
+      "createdAt": "2026-03-28T10:00:00Z",
+      "waterResistance": "100m",
+      "caseAndBezelMaterial": "Stainless steel case and bezel",
+      "weight": "59g",
+      "countryOfOrigin": "USA",
+      "bandMaterial": "Silicone",
+      "powerSupply": "Battery",
+      "batteryLife": "2 Years"
+    },
+    {
+      "_id": "7",
+      "name": "Citizen Eco Drive",
+      "brand": "Citizen",
+      "price": 22000,
+      "discountPrice": 20000,
+      "category": "Luxury",
+      "gender": "Men",
+      "displayType": "Analog",
+      "strapColor": "Silver",
+      "caseWidth": "41mm",
+      "caseThickness": "11mm",
+      "stock": 12,
+      "rating": 4.7,
+      "reviews": 160,
+      "description": "Solar powered eco-drive watch.",
+      "features": [
+        "Solar",
+        "Eco Drive",
+        "Water Resistant"
+      ],
+      "images": [
+        "uploads/watch7.jpg"
+      ],
+      "warranty": {
+        "type": "Manufacturer",
+        "duration": "5 Years"
+      },
+      "createdAt": "2026-03-28T10:00:00Z",
+      "waterResistance": "100m",
+      "caseAndBezelMaterial": "Stainless steel case and bezel",
+      "weight": "127g",
+      "countryOfOrigin": "Japan",
+      "bandMaterial": "Stainless Steel",
+      "powerSupply": "Solar",
+      "batteryLife": "6-12 Months Power Reserve"
+    },
+    {
+      "_id": "8",
+      "name": "Daniel Wellington Classic",
+      "brand": "DW",
+      "price": 9000,
+      "discountPrice": 7500,
+      "category": "Casual",
+      "gender": "Unisex",
+      "displayType": "Analog",
+      "strapColor": "Brown",
+      "caseWidth": "38mm",
+      "caseThickness": "7mm",
+      "stock": 18,
+      "rating": 4.3,
+      "reviews": 130,
+      "description": "Minimalist design watch.",
+      "features": [
+        "Slim",
+        "Minimal",
+        "Quartz"
+      ],
+      "images": [
+        "uploads/watch8.jpg"
+      ],
+      "warranty": {
+        "type": "Brand",
+        "duration": "2 Years"
+      },
+      "createdAt": "2026-03-28T10:00:00Z",
+      "waterResistance": "30m",
+      "caseAndBezelMaterial": "Stainless steel case with slim stainless steel bezel",
+      "weight": "45g",
+      "countryOfOrigin": "Sweden",
+      "bandMaterial": "Leather",
+      "powerSupply": "Battery",
+      "batteryLife": "2 Years"
+    },
+    {
+      "_id": "9",
+      "name": "Apple Watch Series 9",
+      "brand": "Apple",
+      "price": 45000,
+      "discountPrice": 42000,
+      "category": "Smart",
+      "gender": "Unisex",
+      "displayType": "Digital",
+      "strapColor": "White",
+      "caseWidth": "44mm",
+      "caseThickness": "10mm",
+      "stock": 30,
+      "rating": 4.9,
+      "reviews": 500,
+      "description": "Advanced smartwatch with fitness tracking.",
+      "features": [
+        "Heart Rate",
+        "GPS",
+        "Bluetooth"
+      ],
+      "images": [
+        "uploads/watch9.jpg"
+      ],
+      "warranty": {
+        "type": "Brand",
+        "duration": "1 Year"
+      },
+      "createdAt": "2026-03-28T10:00:00Z",
+      "waterResistance": "50m / 5 ATM",
+      "caseAndBezelMaterial": "Aluminum case with ceramic and sapphire crystal back",
+      "weight": "50g",
+      "countryOfOrigin": "USA",
+      "bandMaterial": "Silicone",
+      "powerSupply": "Rechargeable Battery",
+      "batteryLife": "18-36 Hours"
+    },
+    {
+      "_id": "10",
+      "name": "Samsung Galaxy Watch",
+      "brand": "Samsung",
+      "price": 30000,
+      "discountPrice": 28000,
+      "category": "Smart",
+      "gender": "Unisex",
+      "displayType": "Digital",
+      "strapColor": "Black",
+      "caseWidth": "42mm",
+      "caseThickness": "10mm",
+      "stock": 22,
+      "rating": 4.6,
+      "reviews": 280,
+      "description": "Smartwatch with Android compatibility.",
+      "features": [
+        "Bluetooth",
+        "Fitness",
+        "Touchscreen"
+      ],
+      "images": [
+        "uploads/watch10.jpg"
+      ],
+      "warranty": {
+        "type": "Brand",
+        "duration": "1 Year"
+      },
+      "createdAt": "2026-03-28T10:00:00Z",
+      "waterResistance": "50m / 5 ATM",
+      "caseAndBezelMaterial": "Aluminum case with stainless steel bezel",
+      "weight": "43g",
+      "countryOfOrigin": "South Korea",
+      "bandMaterial": "Silicone",
+      "powerSupply": "Rechargeable Battery",
+      "batteryLife": "1-2 Days"
+    },
+    {
+      "_id": "11",
+      "name": "Titan Neo Analog",
+      "brand": "Titan",
+      "price": 8500,
+      "discountPrice": 7800,
+      "category": "Casual",
+      "gender": "Men",
+      "displayType": "Analog",
+      "strapColor": "Black",
+      "caseWidth": "40mm",
+      "caseThickness": "9mm",
+      "stock": 20,
+      "rating": 4.3,
+      "reviews": 110,
+      "description": "Elegant everyday wear watch.",
+      "features": [
+        "Quartz",
+        "Lightweight",
+        "Durable"
+      ],
+      "images": [
+        "uploads/watch11.jpg"
+      ],
+      "warranty": {
+        "type": "Manufacturer",
+        "duration": "2 Years"
+      },
+      "createdAt": "2026-03-28T10:00:00Z",
+      "waterResistance": "50m",
+      "caseAndBezelMaterial": "Stainless steel case and bezel",
+      "weight": "52g",
+      "countryOfOrigin": "India",
+      "bandMaterial": "Leather",
+      "powerSupply": "Battery",
+      "batteryLife": "2 Years"
+    },
+    {
+      "_id": "12",
+      "name": "Casio Vintage Digital",
+      "brand": "Casio",
+      "price": 4000,
+      "discountPrice": 3500,
+      "category": "Casual",
+      "gender": "Unisex",
+      "displayType": "Digital",
+      "strapColor": "Silver",
+      "caseWidth": "36mm",
+      "caseThickness": "8mm",
+      "stock": 35,
+      "rating": 4.5,
+      "reviews": 200,
+      "description": "Retro digital watch design.",
+      "features": [
+        "Alarm",
+        "Stopwatch",
+        "LED"
+      ],
+      "images": [
+        "uploads/watch12.jpg"
+      ],
+      "warranty": {
+        "type": "Brand",
+        "duration": "1 Year"
+      },
+      "createdAt": "2026-03-28T10:00:00Z",
+      "waterResistance": "50m",
+      "caseAndBezelMaterial": "Resin case and bezel",
+      "weight": "43g",
+      "countryOfOrigin": "Japan",
+      "bandMaterial": "Resin",
+      "powerSupply": "Battery",
+      "batteryLife": "5-10 Years"
+    },
+    {
+      "_id": "13",
+      "name": "Seiko 5 Sports",
+      "brand": "Seiko",
+      "price": 22000,
+      "discountPrice": 20000,
+      "category": "Sports",
+      "gender": "Men",
+      "displayType": "Analog",
+      "strapColor": "Blue",
+      "caseWidth": "42mm",
+      "caseThickness": "13mm",
+      "stock": 12,
+      "rating": 4.7,
+      "reviews": 180,
+      "description": "Automatic sports watch.",
+      "features": [
+        "Automatic",
+        "Day-Date",
+        "Water Resistant"
+      ],
+      "images": [
+        "uploads/watch13.jpg"
+      ],
+      "warranty": {
+        "type": "Manufacturer",
+        "duration": "3 Years"
+      },
+      "createdAt": "2026-03-28T10:00:00Z",
+      "waterResistance": "100m",
+      "caseAndBezelMaterial": "Stainless steel case and bezel",
+      "weight": "62g",
+      "countryOfOrigin": "Japan",
+      "bandMaterial": "Silicone",
+      "powerSupply": "Automatic",
+      "batteryLife": "N/A"
+    },
+    {
+      "_id": "14",
+      "name": "Fastrack Reflex",
+      "brand": "Fastrack",
+      "price": 3500,
+      "discountPrice": 3000,
+      "category": "Sports",
+      "gender": "Unisex",
+      "displayType": "Digital",
+      "strapColor": "Red",
+      "caseWidth": "38mm",
+      "caseThickness": "9mm",
+      "stock": 40,
+      "rating": 4.2,
+      "reviews": 220,
+      "description": "Affordable sporty digital watch.",
+      "features": [
+        "Step Counter",
+        "Alarm",
+        "Water Resistant"
+      ],
+      "images": [
+        "uploads/watch14.jpg"
+      ],
+      "warranty": {
+        "type": "Brand",
+        "duration": "1 Year"
+      },
+      "createdAt": "2026-03-28T10:00:00Z",
+      "waterResistance": "100m",
+      "caseAndBezelMaterial": "Resin case and bezel",
+      "weight": "47g",
+      "countryOfOrigin": "India",
+      "bandMaterial": "Resin",
+      "powerSupply": "Battery",
+      "batteryLife": "3-5 Years"
+    },
+    {
+      "_id": "15",
+      "name": "Citizen Chronograph",
+      "brand": "Citizen",
+      "price": 26000,
+      "discountPrice": 24000,
+      "category": "Luxury",
+      "gender": "Men",
+      "displayType": "Analog",
+      "strapColor": "Silver",
+      "caseWidth": "44mm",
+      "caseThickness": "12mm",
+      "stock": 9,
+      "rating": 4.6,
+      "reviews": 150,
+      "description": "Chronograph with premium finish.",
+      "features": [
+        "Chronograph",
+        "Quartz",
+        "Water Resistant"
+      ],
+      "images": [
+        "uploads/watch15.jpg"
+      ],
+      "warranty": {
+        "type": "Manufacturer",
+        "duration": "5 Years"
+      },
+      "createdAt": "2026-03-28T10:00:00Z",
+      "waterResistance": "100m",
+      "caseAndBezelMaterial": "Stainless steel case and bezel",
+      "weight": "140g",
+      "countryOfOrigin": "Japan",
+      "bandMaterial": "Stainless Steel",
+      "powerSupply": "Battery",
+      "batteryLife": "2 Years"
+    },
+    {
+      "_id": "16",
+      "name": "Timex Weekender",
+      "brand": "Timex",
+      "price": 5000,
+      "discountPrice": 4500,
+      "category": "Casual",
+      "gender": "Unisex",
+      "displayType": "Analog",
+      "strapColor": "Green",
+      "caseWidth": "40mm",
+      "caseThickness": "9mm",
+      "stock": 28,
+      "rating": 4.4,
+      "reviews": 170,
+      "description": "Casual fabric strap watch.",
+      "features": [
+        "Indiglo",
+        "Quartz",
+        "Lightweight"
+      ],
+      "images": [
+        "uploads/watch16.jpg"
+      ],
+      "warranty": {
+        "type": "Brand",
+        "duration": "1 Year"
+      },
+      "createdAt": "2026-03-28T10:00:00Z",
+      "waterResistance": "50m",
+      "caseAndBezelMaterial": "Stainless steel case and bezel",
+      "weight": "52g",
+      "countryOfOrigin": "USA",
+      "bandMaterial": "Fabric",
+      "powerSupply": "Battery",
+      "batteryLife": "2 Years"
+    },
+    {
+      "_id": "17",
+      "name": "Noise Smartwatch Pro",
+      "brand": "Noise",
+      "price": 6000,
+      "discountPrice": 5500,
+      "category": "Smart",
+      "gender": "Unisex",
+      "displayType": "Digital",
+      "strapColor": "Black",
+      "caseWidth": "42mm",
+      "caseThickness": "10mm",
+      "stock": 50,
+      "rating": 4.3,
+      "reviews": 300,
+      "description": "Smartwatch with fitness tracking.",
+      "features": [
+        "Bluetooth",
+        "Heart Rate",
+        "Sleep Tracking"
+      ],
+      "images": [
+        "uploads/watch17.jpg"
+      ],
+      "warranty": {
+        "type": "Brand",
+        "duration": "1 Year"
+      },
+      "createdAt": "2026-03-28T10:00:00Z",
+      "waterResistance": "IP68 / 3 ATM",
+      "caseAndBezelMaterial": "Polycarbonate case and metal-finish bezel",
+      "weight": "41g",
+      "countryOfOrigin": "India",
+      "bandMaterial": "Silicone",
+      "powerSupply": "Rechargeable Battery",
+      "batteryLife": "3-7 Days"
+    },
+    {
+      "_id": "18",
+      "name": "Boat Xtend Watch",
+      "brand": "Boat",
+      "price": 3500,
+      "discountPrice": 3000,
+      "category": "Smart",
+      "gender": "Unisex",
+      "displayType": "Digital",
+      "strapColor": "Blue",
+      "caseWidth": "41mm",
+      "caseThickness": "10mm",
+      "stock": 60,
+      "rating": 4.2,
+      "reviews": 250,
+      "description": "Budget smartwatch with Alexa support.",
+      "features": [
+        "Alexa",
+        "Fitness",
+        "Bluetooth"
+      ],
+      "images": [
+        "uploads/watch18.jpg"
+      ],
+      "warranty": {
+        "type": "Brand",
+        "duration": "1 Year"
+      },
+      "createdAt": "2026-03-28T10:00:00Z",
+      "waterResistance": "IP68 / 3 ATM",
+      "caseAndBezelMaterial": "Polycarbonate case and metal-finish bezel",
+      "weight": "39g",
+      "countryOfOrigin": "India",
+      "bandMaterial": "Silicone",
+      "powerSupply": "Rechargeable Battery",
+      "batteryLife": "3-7 Days"
+    },
+    {
+      "_id": "19",
+      "name": "Diesel Mega Chief",
+      "brand": "Diesel",
+      "price": 18000,
+      "discountPrice": 16000,
+      "category": "Luxury",
+      "gender": "Men",
+      "displayType": "Analog",
+      "strapColor": "Black",
+      "caseWidth": "48mm",
+      "caseThickness": "14mm",
+      "stock": 7,
+      "rating": 4.5,
+      "reviews": 90,
+      "description": "Bold oversized dial watch.",
+      "features": [
+        "Chronograph",
+        "Quartz",
+        "Steel Strap"
+      ],
+      "images": [
+        "uploads/watch19.jpg"
+      ],
+      "warranty": {
+        "type": "Manufacturer",
+        "duration": "2 Years"
+      },
+      "createdAt": "2026-03-28T10:00:00Z",
+      "waterResistance": "100m",
+      "caseAndBezelMaterial": "Stainless steel case and bezel",
+      "weight": "160g",
+      "countryOfOrigin": "Italy",
+      "bandMaterial": "Stainless Steel",
+      "powerSupply": "Battery",
+      "batteryLife": "2 Years"
+    },
+    {
+      "_id": "20",
+      "name": "Michael Kors Parker",
+      "brand": "MK",
+      "price": 22000,
+      "discountPrice": 20000,
+      "category": "Luxury",
+      "gender": "Women",
+      "displayType": "Analog",
+      "strapColor": "Gold",
+      "caseWidth": "39mm",
+      "caseThickness": "10mm",
+      "stock": 6,
+      "rating": 4.6,
+      "reviews": 120,
+      "description": "Stylish women’s luxury watch.",
+      "features": [
+        "Quartz",
+        "Elegant",
+        "Water Resistant"
+      ],
+      "images": [
+        "uploads/watch20.jpg"
+      ],
+      "warranty": {
+        "type": "Brand",
+        "duration": "2 Years"
+      },
+      "createdAt": "2026-03-28T10:00:00Z",
+      "waterResistance": "50m",
+      "caseAndBezelMaterial": "Stainless steel case and bezel",
+      "weight": "117g",
+      "countryOfOrigin": "USA",
+      "bandMaterial": "Stainless Steel",
+      "powerSupply": "Battery",
+      "batteryLife": "2 Years"
+    },
+    {
+      "_id": "21",
+      "name": "Invicta Pro Diver",
+      "brand": "Invicta",
+      "price": 14000,
+      "discountPrice": 12000,
+      "category": "Sports",
+      "gender": "Men",
+      "displayType": "Analog",
+      "strapColor": "Silver",
+      "caseWidth": "43mm",
+      "caseThickness": "13mm",
+      "stock": 11,
+      "rating": 4.4,
+      "reviews": 140,
+      "description": "Affordable diver watch.",
+      "features": [
+        "Automatic",
+        "Water Resistant",
+        "Durable"
+      ],
+      "images": [
+        "uploads/watch21.jpg"
+      ],
+      "warranty": {
+        "type": "Manufacturer",
+        "duration": "3 Years"
+      },
+      "createdAt": "2026-03-28T10:00:00Z",
+      "waterResistance": "200m",
+      "caseAndBezelMaterial": "Stainless steel case and bezel",
+      "weight": "140g",
+      "countryOfOrigin": "Switzerland",
+      "bandMaterial": "Stainless Steel",
+      "powerSupply": "Automatic",
+      "batteryLife": "N/A"
+    },
+    {
+      "_id": "22",
+      "name": "Orient Bambino",
+      "brand": "Orient",
+      "price": 18000,
+      "discountPrice": 16000,
+      "category": "Casual",
+      "gender": "Men",
+      "displayType": "Analog",
+      "strapColor": "Brown",
+      "caseWidth": "42mm",
+      "caseThickness": "12mm",
+      "stock": 10,
+      "rating": 4.7,
+      "reviews": 130,
+      "description": "Classic dress watch.",
+      "features": [
+        "Automatic",
+        "Leather Strap",
+        "Elegant"
+      ],
+      "images": [
+        "uploads/watch22.jpg"
+      ],
+      "warranty": {
+        "type": "Brand",
+        "duration": "2 Years"
+      },
+      "createdAt": "2026-03-28T10:00:00Z",
+      "waterResistance": "30m",
+      "caseAndBezelMaterial": "Stainless steel case and bezel",
+      "weight": "60g",
+      "countryOfOrigin": "Japan",
+      "bandMaterial": "Leather",
+      "powerSupply": "Automatic",
+      "batteryLife": "N/A"
+    },
+    {
+      "_id": "23",
+      "name": "Hamilton Khaki Field",
+      "brand": "Hamilton",
+      "price": 55000,
+      "discountPrice": 50000,
+      "category": "Luxury",
+      "gender": "Men",
+      "displayType": "Analog",
+      "strapColor": "Green",
+      "caseWidth": "42mm",
+      "caseThickness": "11mm",
+      "stock": 5,
+      "rating": 4.8,
+      "reviews": 85,
+      "description": "Military inspired field watch.",
+      "features": [
+        "Automatic",
+        "Durable",
+        "Water Resistant"
+      ],
+      "images": [
+        "uploads/watch23.jpg"
+      ],
+      "warranty": {
+        "type": "Manufacturer",
+        "duration": "5 Years"
+      },
+      "createdAt": "2026-03-28T10:00:00Z",
+      "waterResistance": "100m",
+      "caseAndBezelMaterial": "Stainless steel case and bezel",
+      "weight": "59g",
+      "countryOfOrigin": "Switzerland",
+      "bandMaterial": "Leather",
+      "powerSupply": "Automatic",
+      "batteryLife": "N/A"
+    },
+    {
+      "_id": "24",
+      "name": "Garmin Forerunner",
+      "brand": "Garmin",
+      "price": 30000,
+      "discountPrice": 27000,
+      "category": "Sports",
+      "gender": "Unisex",
+      "displayType": "Digital",
+      "strapColor": "Black",
+      "caseWidth": "45mm",
+      "caseThickness": "12mm",
+      "stock": 14,
+      "rating": 4.7,
+      "reviews": 200,
+      "description": "GPS running smartwatch.",
+      "features": [
+        "GPS",
+        "Heart Rate",
+        "Fitness"
+      ],
+      "images": [
+        "uploads/watch24.jpg"
+      ],
+      "warranty": {
+        "type": "Brand",
+        "duration": "2 Years"
+      },
+      "createdAt": "2026-03-28T10:00:00Z",
+      "waterResistance": "100m",
+      "caseAndBezelMaterial": "Fiber-reinforced polymer case and bezel",
+      "weight": "64g",
+      "countryOfOrigin": "USA",
+      "bandMaterial": "Silicone",
+      "powerSupply": "Rechargeable Battery",
+      "batteryLife": "7-14 Days"
+    },
+    {
+      "_id": "25",
+      "name": "Skagen Falster",
+      "brand": "Skagen",
+      "price": 16000,
+      "discountPrice": 14000,
+      "category": "Smart",
+      "gender": "Unisex",
+      "displayType": "Digital",
+      "strapColor": "Silver",
+      "caseWidth": "40mm",
+      "caseThickness": "9mm",
+      "stock": 13,
+      "rating": 4.3,
+      "reviews": 100,
+      "description": "Minimalist smartwatch.",
+      "features": [
+        "Touchscreen",
+        "Bluetooth",
+        "Stylish"
+      ],
+      "images": [
+        "uploads/watch25.jpg"
+      ],
+      "warranty": {
+        "type": "Brand",
+        "duration": "1 Year"
+      },
+      "createdAt": "2026-03-28T10:00:00Z",
+      "waterResistance": "IP68 / 3 ATM",
+      "caseAndBezelMaterial": "Polycarbonate case and metal-finish bezel",
+      "weight": "37g",
+      "countryOfOrigin": "Denmark",
+      "bandMaterial": "Silicone",
+      "powerSupply": "Rechargeable Battery",
+      "batteryLife": "3-7 Days"
+    },
+    {
+      "_id": "26",
+      "name": "Timex Ironman Digital",
+      "brand": "Timex",
+      "price": 6000,
+      "discountPrice": 5500,
+      "category": "Sports",
+      "gender": "Unisex",
+      "displayType": "Digital",
+      "strapColor": "Black",
+      "caseWidth": "43mm",
+      "caseThickness": "11mm",
+      "stock": 30,
+      "rating": 4.4,
+      "reviews": 190,
+      "description": "Durable sports watch with stopwatch.",
+      "features": [
+        "Stopwatch",
+        "Alarm",
+        "Water Resistant"
+      ],
+      "images": [
+        "uploads/watch26.jpg"
+      ],
+      "warranty": {
+        "type": "Brand",
+        "duration": "1 Year"
+      },
+      "createdAt": "2026-03-28T10:00:00Z",
+      "waterResistance": "100m",
+      "caseAndBezelMaterial": "Resin case and bezel",
+      "weight": "57g",
+      "countryOfOrigin": "USA",
+      "bandMaterial": "Resin",
+      "powerSupply": "Battery",
+      "batteryLife": "5-10 Years"
+    },
+    {
+      "_id": "27",
+      "name": "Fossil Machine Black",
+      "brand": "Fossil",
+      "price": 14000,
+      "discountPrice": 12500,
+      "category": "Casual",
+      "gender": "Men",
+      "displayType": "Analog",
+      "strapColor": "Black",
+      "caseWidth": "45mm",
+      "caseThickness": "12mm",
+      "stock": 18,
+      "rating": 4.5,
+      "reviews": 140,
+      "description": "Bold black dial stylish watch.",
+      "features": [
+        "Quartz",
+        "Steel Strap",
+        "Chronograph"
+      ],
+      "images": [
+        "uploads/watch27.jpg"
+      ],
+      "warranty": {
+        "type": "Manufacturer",
+        "duration": "2 Years"
+      },
+      "createdAt": "2026-03-28T10:00:00Z",
+      "waterResistance": "30m",
+      "caseAndBezelMaterial": "Stainless steel case and bezel",
+      "weight": "66g",
+      "countryOfOrigin": "USA",
+      "bandMaterial": "Stainless Steel",
+      "powerSupply": "Battery",
+      "batteryLife": "2 Years"
+    },
+    {
+      "_id": "28",
+      "name": "Casio Edifice Chrono",
+      "brand": "Casio",
+      "price": 18000,
+      "discountPrice": 16500,
+      "category": "Luxury",
+      "gender": "Men",
+      "displayType": "Analog",
+      "strapColor": "Silver",
+      "caseWidth": "44mm",
+      "caseThickness": "11mm",
+      "stock": 14,
+      "rating": 4.6,
+      "reviews": 170,
+      "description": "Premium chronograph with steel finish.",
+      "features": [
+        "Chronograph",
+        "Quartz",
+        "Water Resistant"
+      ],
+      "images": [
+        "uploads/watch28.jpg"
+      ],
+      "warranty": {
+        "type": "Brand",
+        "duration": "2 Years"
+      },
+      "createdAt": "2026-03-28T10:00:00Z",
+      "waterResistance": "100m",
+      "caseAndBezelMaterial": "Stainless steel case and bezel",
+      "weight": "138g",
+      "countryOfOrigin": "Japan",
+      "bandMaterial": "Stainless Steel",
+      "powerSupply": "Battery",
+      "batteryLife": "2 Years"
+    },
+    {
+      "_id": "29",
+      "name": "Titan Raga Women",
+      "brand": "Titan",
+      "price": 9000,
+      "discountPrice": 8200,
+      "category": "Luxury",
+      "gender": "Women",
+      "displayType": "Analog",
+      "strapColor": "Gold",
+      "caseWidth": "34mm",
+      "caseThickness": "8mm",
+      "stock": 16,
+      "rating": 4.5,
+      "reviews": 150,
+      "description": "Elegant gold finish women's watch.",
+      "features": [
+        "Quartz",
+        "Elegant",
+        "Lightweight"
+      ],
+      "images": [
+        "uploads/watch29.jpg"
+      ],
+      "warranty": {
+        "type": "Manufacturer",
+        "duration": "2 Years"
+      },
+      "createdAt": "2026-03-28T10:00:00Z",
+      "waterResistance": "50m",
+      "caseAndBezelMaterial": "Stainless steel case and bezel",
+      "weight": "94g",
+      "countryOfOrigin": "India",
+      "bandMaterial": "Stainless Steel",
+      "powerSupply": "Battery",
+      "batteryLife": "2 Years"
+    },
+    {
+      "_id": "30",
+      "name": "Seiko Presage Automatic",
+      "brand": "Seiko",
+      "price": 38000,
+      "discountPrice": 35000,
+      "category": "Luxury",
+      "gender": "Men",
+      "displayType": "Analog",
+      "strapColor": "Brown",
+      "caseWidth": "41mm",
+      "caseThickness": "12mm",
+      "stock": 9,
+      "rating": 4.8,
+      "reviews": 120,
+      "description": "Elegant automatic dress watch.",
+      "features": [
+        "Automatic",
+        "Sapphire",
+        "Leather Strap"
+      ],
+      "images": [
+        "uploads/watch30.jpg"
+      ],
+      "warranty": {
+        "type": "Brand",
+        "duration": "3 Years"
+      },
+      "createdAt": "2026-03-28T10:00:00Z",
+      "waterResistance": "100m",
+      "caseAndBezelMaterial": "Stainless steel case and bezel",
+      "weight": "59g",
+      "countryOfOrigin": "Japan",
+      "bandMaterial": "Leather",
+      "powerSupply": "Automatic",
+      "batteryLife": "N/A"
+    },
+    {
+      "_id": "31",
+      "name": "Boat Storm Smartwatch",
+      "brand": "Boat",
+      "price": 2500,
+      "discountPrice": 2200,
+      "category": "Smart",
+      "gender": "Unisex",
+      "displayType": "Digital",
+      "strapColor": "Black",
+      "caseWidth": "40mm",
+      "caseThickness": "9mm",
+      "stock": 60,
+      "rating": 4.2,
+      "reviews": 300,
+      "description": "Affordable smartwatch with fitness tracking.",
+      "features": [
+        "Bluetooth",
+        "Fitness",
+        "Touchscreen"
+      ],
+      "images": [
+        "uploads/watch31.jpg"
+      ],
+      "warranty": {
+        "type": "Brand",
+        "duration": "1 Year"
+      },
+      "createdAt": "2026-03-28T10:00:00Z",
+      "waterResistance": "IP68 / 3 ATM",
+      "caseAndBezelMaterial": "Polycarbonate case and metal-finish bezel",
+      "weight": "36g",
+      "countryOfOrigin": "India",
+      "bandMaterial": "Silicone",
+      "powerSupply": "Rechargeable Battery",
+      "batteryLife": "3-7 Days"
+    },
+    {
+      "_id": "32",
+      "name": "Noise ColorFit Ultra",
+      "brand": "Noise",
+      "price": 7000,
+      "discountPrice": 6500,
+      "category": "Smart",
+      "gender": "Unisex",
+      "displayType": "Digital",
+      "strapColor": "Blue",
+      "caseWidth": "44mm",
+      "caseThickness": "10mm",
+      "stock": 45,
+      "rating": 4.4,
+      "reviews": 280,
+      "description": "Stylish smartwatch with AMOLED display.",
+      "features": [
+        "AMOLED",
+        "Fitness",
+        "Bluetooth"
+      ],
+      "images": [
+        "uploads/watch32.jpg"
+      ],
+      "warranty": {
+        "type": "Brand",
+        "duration": "1 Year"
+      },
+      "createdAt": "2026-03-28T10:00:00Z",
+      "waterResistance": "IP68 / 3 ATM",
+      "caseAndBezelMaterial": "Polycarbonate case and metal-finish bezel",
+      "weight": "44g",
+      "countryOfOrigin": "India",
+      "bandMaterial": "Silicone",
+      "powerSupply": "Rechargeable Battery",
+      "batteryLife": "3-7 Days"
+    },
+    {
+      "_id": "33",
+      "name": "Garmin Venu Sq",
+      "brand": "Garmin",
+      "price": 28000,
+      "discountPrice": 25000,
+      "category": "Sports",
+      "gender": "Unisex",
+      "displayType": "Digital",
+      "strapColor": "Gray",
+      "caseWidth": "43mm",
+      "caseThickness": "11mm",
+      "stock": 20,
+      "rating": 4.6,
+      "reviews": 210,
+      "description": "Advanced fitness smartwatch.",
+      "features": [
+        "GPS",
+        "Heart Rate",
+        "Sleep Tracking"
+      ],
+      "images": [
+        "uploads/watch33.jpg"
+      ],
+      "warranty": {
+        "type": "Brand",
+        "duration": "2 Years"
+      },
+      "createdAt": "2026-03-28T10:00:00Z",
+      "waterResistance": "100m",
+      "caseAndBezelMaterial": "Fiber-reinforced polymer case and bezel",
+      "weight": "60g",
+      "countryOfOrigin": "USA",
+      "bandMaterial": "Silicone",
+      "powerSupply": "Rechargeable Battery",
+      "batteryLife": "7-14 Days"
+    },
+    {
+      "_id": "34",
+      "name": "Michael Kors Lexington",
+      "brand": "MK",
+      "price": 25000,
+      "discountPrice": 22000,
+      "category": "Luxury",
+      "gender": "Women",
+      "displayType": "Analog",
+      "strapColor": "Gold",
+      "caseWidth": "38mm",
+      "caseThickness": "10mm",
+      "stock": 7,
+      "rating": 4.7,
+      "reviews": 130,
+      "description": "Luxury gold-tone women's watch.",
+      "features": [
+        "Quartz",
+        "Elegant",
+        "Water Resistant"
+      ],
+      "images": [
+        "uploads/watch34.jpg"
+      ],
+      "warranty": {
+        "type": "Brand",
+        "duration": "2 Years"
+      },
+      "createdAt": "2026-03-28T10:00:00Z",
+      "waterResistance": "50m",
+      "caseAndBezelMaterial": "Stainless steel case and bezel",
+      "weight": "114g",
+      "countryOfOrigin": "USA",
+      "bandMaterial": "Stainless Steel",
+      "powerSupply": "Battery",
+      "batteryLife": "2 Years"
+    },
+    {
+      "_id": "35",
+      "name": "Diesel Overflow",
+      "brand": "Diesel",
+      "price": 20000,
+      "discountPrice": 18000,
+      "category": "Luxury",
+      "gender": "Men",
+      "displayType": "Analog",
+      "strapColor": "Black",
+      "caseWidth": "49mm",
+      "caseThickness": "14mm",
+      "stock": 6,
+      "rating": 4.5,
+      "reviews": 90,
+      "description": "Bold oversized luxury watch.",
+      "features": [
+        "Chronograph",
+        "Quartz",
+        "Steel Strap"
+      ],
+      "images": [
+        "uploads/watch35.jpg"
+      ],
+      "warranty": {
+        "type": "Manufacturer",
+        "duration": "2 Years"
+      },
+      "createdAt": "2026-03-28T10:00:00Z",
+      "waterResistance": "100m",
+      "caseAndBezelMaterial": "Stainless steel case and bezel",
+      "weight": "164g",
+      "countryOfOrigin": "Italy",
+      "bandMaterial": "Stainless Steel",
+      "powerSupply": "Battery",
+      "batteryLife": "2 Years"
+    },
+    {
+      "_id": "36",
+      "name": "Orient Ray II Diver",
+      "brand": "Orient",
+      "price": 22000,
+      "discountPrice": 20000,
+      "category": "Sports",
+      "gender": "Men",
+      "displayType": "Analog",
+      "strapColor": "Blue",
+      "caseWidth": "42mm",
+      "caseThickness": "13mm",
+      "stock": 10,
+      "rating": 4.7,
+      "reviews": 110,
+      "description": "Automatic diver watch with blue dial.",
+      "features": [
+        "Automatic",
+        "Water Resistant",
+        "Durable"
+      ],
+      "images": [
+        "uploads/watch36.jpg"
+      ],
+      "warranty": {
+        "type": "Brand",
+        "duration": "3 Years"
+      },
+      "createdAt": "2026-03-28T10:00:00Z",
+      "waterResistance": "200m",
+      "caseAndBezelMaterial": "Stainless steel case and bezel",
+      "weight": "136g",
+      "countryOfOrigin": "Japan",
+      "bandMaterial": "Silicone",
+      "powerSupply": "Automatic",
+      "batteryLife": "N/A"
+    },
+    {
+      "_id": "37",
+      "name": "Hamilton Jazzmaster",
+      "brand": "Hamilton",
+      "price": 65000,
+      "discountPrice": 60000,
+      "category": "Luxury",
+      "gender": "Men",
+      "displayType": "Analog",
+      "strapColor": "Brown",
+      "caseWidth": "42mm",
+      "caseThickness": "11mm",
+      "stock": 4,
+      "rating": 4.8,
+      "reviews": 75,
+      "description": "Elegant luxury automatic watch.",
+      "features": [
+        "Automatic",
+        "Leather Strap",
+        "Sapphire"
+      ],
+      "images": [
+        "uploads/watch37.jpg"
+      ],
+      "warranty": {
+        "type": "Manufacturer",
+        "duration": "5 Years"
+      },
+      "createdAt": "2026-03-28T10:00:00Z",
+      "waterResistance": "100m",
+      "caseAndBezelMaterial": "Stainless steel case and bezel",
+      "weight": "59g",
+      "countryOfOrigin": "Switzerland",
+      "bandMaterial": "Leather",
+      "powerSupply": "Automatic",
+      "batteryLife": "N/A"
+    },
+    {
+      "_id": "38",
+      "name": "Skagen Signatur",
+      "brand": "Skagen",
+      "price": 12000,
+      "discountPrice": 10000,
+      "category": "Casual",
+      "gender": "Unisex",
+      "displayType": "Analog",
+      "strapColor": "Black",
+      "caseWidth": "40mm",
+      "caseThickness": "7mm",
+      "stock": 15,
+      "rating": 4.4,
+      "reviews": 95,
+      "description": "Minimalist ultra-thin watch.",
+      "features": [
+        "Slim",
+        "Quartz",
+        "Lightweight"
+      ],
+      "images": [
+        "uploads/watch38.jpg"
+      ],
+      "warranty": {
+        "type": "Brand",
+        "duration": "2 Years"
+      },
+      "createdAt": "2026-03-28T10:00:00Z",
+      "waterResistance": "30m",
+      "caseAndBezelMaterial": "Stainless steel case with slim stainless steel bezel",
+      "weight": "49g",
+      "countryOfOrigin": "Denmark",
+      "bandMaterial": "Leather",
+      "powerSupply": "Battery",
+      "batteryLife": "2 Years"
+    },
+    {
+      "_id": "39",
+      "name": "Apple Watch SE",
+      "brand": "Apple",
+      "price": 32000,
+      "discountPrice": 30000,
+      "category": "Smart",
+      "gender": "Unisex",
+      "displayType": "Digital",
+      "strapColor": "White",
+      "caseWidth": "44mm",
+      "caseThickness": "10mm",
+      "stock": 25,
+      "rating": 4.8,
+      "reviews": 400,
+      "description": "Smartwatch with essential features.",
+      "features": [
+        "Bluetooth",
+        "Fitness",
+        "Touchscreen"
+      ],
+      "images": [
+        "uploads/watch39.jpg"
+      ],
+      "warranty": {
+        "type": "Brand",
+        "duration": "1 Year"
+      },
+      "createdAt": "2026-03-28T10:00:00Z",
+      "waterResistance": "50m / 5 ATM",
+      "caseAndBezelMaterial": "Aluminum case with ceramic and sapphire crystal back",
+      "weight": "50g",
+      "countryOfOrigin": "USA",
+      "bandMaterial": "Silicone",
+      "powerSupply": "Rechargeable Battery",
+      "batteryLife": "18-36 Hours"
+    },
+    {
+      "_id": "40",
+      "name": "Samsung Watch 5",
+      "brand": "Samsung",
+      "price": 30000,
+      "discountPrice": 28000,
+      "category": "Smart",
+      "gender": "Unisex",
+      "displayType": "Digital",
+      "strapColor": "Gray",
+      "caseWidth": "42mm",
+      "caseThickness": "10mm",
+      "stock": 22,
+      "rating": 4.6,
+      "reviews": 260,
+      "description": "Advanced Android smartwatch.",
+      "features": [
+        "Bluetooth",
+        "GPS",
+        "Fitness"
+      ],
+      "images": [
+        "uploads/watch40.jpg"
+      ],
+      "warranty": {
+        "type": "Brand",
+        "duration": "1 Year"
+      },
+      "createdAt": "2026-03-28T10:00:00Z",
+      "waterResistance": "50m / 5 ATM",
+      "caseAndBezelMaterial": "Aluminum case with stainless steel bezel",
+      "weight": "43g",
+      "countryOfOrigin": "South Korea",
+      "bandMaterial": "Silicone",
+      "powerSupply": "Rechargeable Battery",
+      "batteryLife": "1-2 Days"
+    },
+    {
+      "_id": "41",
+      "name": "Fastrack Bold Analog",
+      "brand": "Fastrack",
+      "price": 3000,
+      "discountPrice": 2500,
+      "category": "Casual",
+      "gender": "Men",
+      "displayType": "Analog",
+      "strapColor": "Black",
+      "caseWidth": "42mm",
+      "caseThickness": "9mm",
+      "stock": 50,
+      "rating": 4.1,
+      "reviews": 180,
+      "description": "Affordable bold design watch.",
+      "features": [
+        "Quartz",
+        "Durable",
+        "Lightweight"
+      ],
+      "images": [
+        "uploads/watch41.jpg"
+      ],
+      "warranty": {
+        "type": "Brand",
+        "duration": "1 Year"
+      },
+      "createdAt": "2026-03-28T10:00:00Z",
+      "waterResistance": "50m",
+      "caseAndBezelMaterial": "Stainless steel case and bezel",
+      "weight": "56g",
+      "countryOfOrigin": "India",
+      "bandMaterial": "Leather",
+      "powerSupply": "Battery",
+      "batteryLife": "2 Years"
+    },
+    {
+      "_id": "42",
+      "name": "Casio Youth Analog",
+      "brand": "Casio",
+      "price": 2500,
+      "discountPrice": 2200,
+      "category": "Casual",
+      "gender": "Men",
+      "displayType": "Analog",
+      "strapColor": "Blue",
+      "caseWidth": "39mm",
+      "caseThickness": "8mm",
+      "stock": 55,
+      "rating": 4.3,
+      "reviews": 150,
+      "description": "Simple everyday analog watch.",
+      "features": [
+        "Quartz",
+        "Durable",
+        "Water Resistant"
+      ],
+      "images": [
+        "uploads/watch42.jpg"
+      ],
+      "warranty": {
+        "type": "Brand",
+        "duration": "1 Year"
+      },
+      "createdAt": "2026-03-28T10:00:00Z",
+      "waterResistance": "50m",
+      "caseAndBezelMaterial": "Stainless steel case and bezel",
+      "weight": "49g",
+      "countryOfOrigin": "Japan",
+      "bandMaterial": "Leather",
+      "powerSupply": "Battery",
+      "batteryLife": "2 Years"
+    },
+    {
+      "_id": "43",
+      "name": "Seiko Solar Chrono",
+      "brand": "Seiko",
+      "price": 30000,
+      "discountPrice": 27000,
+      "category": "Luxury",
+      "gender": "Men",
+      "displayType": "Analog",
+      "strapColor": "Silver",
+      "caseWidth": "44mm",
+      "caseThickness": "12mm",
+      "stock": 8,
+      "rating": 4.7,
+      "reviews": 140,
+      "description": "Solar powered chronograph watch.",
+      "features": [
+        "Solar",
+        "Chronograph",
+        "Durable"
+      ],
+      "images": [
+        "uploads/watch43.jpg"
+      ],
+      "warranty": {
+        "type": "Manufacturer",
+        "duration": "3 Years"
+      },
+      "createdAt": "2026-03-28T10:00:00Z",
+      "waterResistance": "100m",
+      "caseAndBezelMaterial": "Stainless steel case and bezel",
+      "weight": "140g",
+      "countryOfOrigin": "Japan",
+      "bandMaterial": "Stainless Steel",
+      "powerSupply": "Solar",
+      "batteryLife": "6-12 Months Power Reserve"
+    },
+    {
+      "_id": "44",
+      "name": "Citizen Promaster",
+      "brand": "Citizen",
+      "price": 35000,
+      "discountPrice": 32000,
+      "category": "Sports",
+      "gender": "Men",
+      "displayType": "Analog",
+      "strapColor": "Black",
+      "caseWidth": "45mm",
+      "caseThickness": "13mm",
+      "stock": 6,
+      "rating": 4.8,
+      "reviews": 100,
+      "description": "Professional diver watch.",
+      "features": [
+        "Eco Drive",
+        "Water Resistant",
+        "Durable"
+      ],
+      "images": [
+        "uploads/watch44.jpg"
+      ],
+      "warranty": {
+        "type": "Brand",
+        "duration": "5 Years"
+      },
+      "createdAt": "2026-03-28T10:00:00Z",
+      "waterResistance": "200m",
+      "caseAndBezelMaterial": "Stainless steel case and bezel",
+      "weight": "147g",
+      "countryOfOrigin": "Japan",
+      "bandMaterial": "Silicone",
+      "powerSupply": "Solar",
+      "batteryLife": "6-12 Months Power Reserve"
+    },
+    {
+      "_id": "45",
+      "name": "Tommy Hilfiger Classic",
+      "brand": "Tommy",
+      "price": 12000,
+      "discountPrice": 10000,
+      "category": "Casual",
+      "gender": "Men",
+      "displayType": "Analog",
+      "strapColor": "Brown",
+      "caseWidth": "41mm",
+      "caseThickness": "9mm",
+      "stock": 14,
+      "rating": 4.4,
+      "reviews": 120,
+      "description": "Classic branded watch.",
+      "features": [
+        "Quartz",
+        "Elegant",
+        "Lightweight"
+      ],
+      "images": [
+        "uploads/watch45.jpg"
+      ],
+      "warranty": {
+        "type": "Brand",
+        "duration": "2 Years"
+      },
+      "createdAt": "2026-03-28T10:00:00Z",
+      "waterResistance": "30m",
+      "caseAndBezelMaterial": "Stainless steel case and bezel",
+      "weight": "54g",
+      "countryOfOrigin": "USA",
+      "bandMaterial": "Leather",
+      "powerSupply": "Battery",
+      "batteryLife": "2 Years"
+    },
+    {
+      "_id": "46",
+      "name": "Police Analog Watch",
+      "brand": "Police",
+      "price": 14000,
+      "discountPrice": 12000,
+      "category": "Casual",
+      "gender": "Men",
+      "displayType": "Analog",
+      "strapColor": "Black",
+      "caseWidth": "44mm",
+      "caseThickness": "11mm",
+      "stock": 12,
+      "rating": 4.3,
+      "reviews": 95,
+      "description": "Bold stylish watch.",
+      "features": [
+        "Quartz",
+        "Steel Strap",
+        "Durable"
+      ],
+      "images": [
+        "uploads/watch46.jpg"
+      ],
+      "warranty": {
+        "type": "Brand",
+        "duration": "2 Years"
+      },
+      "createdAt": "2026-03-28T10:00:00Z",
+      "waterResistance": "50m",
+      "caseAndBezelMaterial": "Stainless steel case and bezel",
+      "weight": "62g",
+      "countryOfOrigin": "Italy",
+      "bandMaterial": "Stainless Steel",
+      "powerSupply": "Battery",
+      "batteryLife": "2 Years"
+    },
+    {
+      "_id": "47",
+      "name": "Guess Connect Smart",
+      "brand": "Guess",
+      "price": 20000,
+      "discountPrice": 18000,
+      "category": "Smart",
+      "gender": "Unisex",
+      "displayType": "Digital",
+      "strapColor": "Gold",
+      "caseWidth": "42mm",
+      "caseThickness": "10mm",
+      "stock": 9,
+      "rating": 4.4,
+      "reviews": 85,
+      "description": "Fashion smartwatch.",
+      "features": [
+        "Bluetooth",
+        "Touchscreen",
+        "Stylish"
+      ],
+      "images": [
+        "uploads/watch47.jpg"
+      ],
+      "warranty": {
+        "type": "Brand",
+        "duration": "1 Year"
+      },
+      "createdAt": "2026-03-28T10:00:00Z",
+      "waterResistance": "IP68 / 3 ATM",
+      "caseAndBezelMaterial": "Polycarbonate case and metal-finish bezel",
+      "weight": "42g",
+      "countryOfOrigin": "USA",
+      "bandMaterial": "Silicone",
+      "powerSupply": "Rechargeable Battery",
+      "batteryLife": "3-7 Days"
+    },
+    {
+      "_id": "48",
+      "name": "Emporio Armani Classic",
+      "brand": "Armani",
+      "price": 28000,
+      "discountPrice": 25000,
+      "category": "Luxury",
+      "gender": "Men",
+      "displayType": "Analog",
+      "strapColor": "Black",
+      "caseWidth": "43mm",
+      "caseThickness": "11mm",
+      "stock": 7,
+      "rating": 4.6,
+      "reviews": 105,
+      "description": "Premium designer watch.",
+      "features": [
+        "Quartz",
+        "Elegant",
+        "Leather Strap"
+      ],
+      "images": [
+        "uploads/watch48.jpg"
+      ],
+      "warranty": {
+        "type": "Manufacturer",
+        "duration": "2 Years"
+      },
+      "createdAt": "2026-03-28T10:00:00Z",
+      "waterResistance": "50m",
+      "caseAndBezelMaterial": "Stainless steel case and bezel",
+      "weight": "61g",
+      "countryOfOrigin": "Italy",
+      "bandMaterial": "Leather",
+      "powerSupply": "Battery",
+      "batteryLife": "2 Years"
+    },
+    {
+      "_id": "49",
+      "name": "Daniel Wellington Petite",
+      "brand": "DW",
+      "price": 9000,
+      "discountPrice": 8000,
+      "category": "Casual",
+      "gender": "Women",
+      "displayType": "Analog",
+      "strapColor": "Rose Gold",
+      "caseWidth": "36mm",
+      "caseThickness": "7mm",
+      "stock": 16,
+      "rating": 4.5,
+      "reviews": 140,
+      "description": "Minimalist women watch.",
+      "features": [
+        "Slim",
+        "Quartz",
+        "Elegant"
+      ],
+      "images": [
+        "uploads/watch49.jpg"
+      ],
+      "warranty": {
+        "type": "Brand",
+        "duration": "2 Years"
+      },
+      "createdAt": "2026-03-28T10:00:00Z",
+      "waterResistance": "30m",
+      "caseAndBezelMaterial": "Stainless steel case and bezel",
+      "weight": "98g",
+      "countryOfOrigin": "Sweden",
+      "bandMaterial": "Stainless Steel",
+      "powerSupply": "Battery",
+      "batteryLife": "2 Years"
+    },
+    {
+      "_id": "50",
+      "name": "Boat Wave Lite",
+      "brand": "Boat",
+      "price": 3000,
+      "discountPrice": 2500,
+      "category": "Smart",
+      "gender": "Unisex",
+      "displayType": "Digital",
+      "strapColor": "Black",
+      "caseWidth": "40mm",
+      "caseThickness": "9mm",
+      "stock": 65,
+      "rating": 4.2,
+      "reviews": 220,
+      "description": "Budget smartwatch with basic features.",
+      "features": [
+        "Fitness",
+        "Bluetooth",
+        "Touchscreen"
+      ],
+      "images": [
+        "uploads/watch50.jpg"
+      ],
+      "warranty": {
+        "type": "Brand",
+        "duration": "1 Year"
+      },
+      "createdAt": "2026-03-28T10:00:00Z",
+      "waterResistance": "IP68 / 3 ATM",
+      "caseAndBezelMaterial": "Polycarbonate case and metal-finish bezel",
+      "weight": "36g",
+      "countryOfOrigin": "India",
+      "bandMaterial": "Silicone",
+      "powerSupply": "Rechargeable Battery",
+      "batteryLife": "3-7 Days"
+    },
+    {
+      "_id": "51",
+      "name": "Rolex Datejust Silver",
+      "brand": "Rolex",
+      "price": 780000,
+      "discountPrice": 750000,
+      "category": "Luxury",
+      "gender": "Men",
+      "displayType": "Analog",
+      "strapColor": "Silver",
+      "caseWidth": "41mm",
+      "caseThickness": "12mm",
+      "stock": 4,
+      "rating": 4.9,
+      "reviews": 98,
+      "description": "Classic luxury watch with iconic fluted bezel.",
+      "features": [
+        "Automatic",
+        "Date Display",
+        "Sapphire Glass"
+      ],
+      "images": [
+        "uploads/watch51.jpg"
+      ],
+      "warranty": {
+        "type": "Manufacturer",
+        "duration": "5 Years"
+      },
+      "createdAt": "2026-03-28T10:00:00Z",
+      "waterResistance": "100m",
+      "caseAndBezelMaterial": "Stainless steel case and bezel",
+      "weight": "130g",
+      "countryOfOrigin": "Switzerland",
+      "bandMaterial": "Stainless Steel",
+      "powerSupply": "Automatic",
+      "batteryLife": "N/A"
+    },
+    {
+      "_id": "52",
+      "name": "Casio Youth Black Dial",
+      "brand": "Casio",
+      "price": 3200,
+      "discountPrice": 2800,
+      "category": "Casual",
+      "gender": "Men",
+      "displayType": "Analog",
+      "strapColor": "Black",
+      "caseWidth": "39mm",
+      "caseThickness": "8mm",
+      "stock": 42,
+      "rating": 4.3,
+      "reviews": 165,
+      "description": "Simple and reliable everyday analog watch.",
+      "features": [
+        "Quartz",
+        "Durable",
+        "Water Resistant"
+      ],
+      "images": [
+        "uploads/watch52.jpg"
+      ],
+      "warranty": {
+        "type": "Brand",
+        "duration": "1 Year"
+      },
+      "createdAt": "2026-03-28T10:00:00Z",
+      "waterResistance": "50m",
+      "caseAndBezelMaterial": "Stainless steel case and bezel",
+      "weight": "49g",
+      "countryOfOrigin": "Japan",
+      "bandMaterial": "Leather",
+      "powerSupply": "Battery",
+      "batteryLife": "2 Years"
+    },
+    {
+      "_id": "53",
+      "name": "Fossil Townsman Leather",
+      "brand": "Fossil",
+      "price": 16500,
+      "discountPrice": 14500,
+      "category": "Casual",
+      "gender": "Men",
+      "displayType": "Analog",
+      "strapColor": "Brown",
+      "caseWidth": "44mm",
+      "caseThickness": "11mm",
+      "stock": 13,
+      "rating": 4.5,
+      "reviews": 112,
+      "description": "Sophisticated leather strap watch for office and casual wear.",
+      "features": [
+        "Quartz",
+        "Leather Strap",
+        "Chronograph"
+      ],
+      "images": [
+        "uploads/watch53.jpg"
+      ],
+      "warranty": {
+        "type": "Manufacturer",
+        "duration": "2 Years"
+      },
+      "createdAt": "2026-03-28T10:00:00Z",
+      "waterResistance": "30m",
+      "caseAndBezelMaterial": "Stainless steel case and bezel",
+      "weight": "62g",
+      "countryOfOrigin": "USA",
+      "bandMaterial": "Leather",
+      "powerSupply": "Battery",
+      "batteryLife": "2 Years"
+    },
+    {
+      "_id": "54",
+      "name": "Titan Karishma Gold",
+      "brand": "Titan",
+      "price": 7800,
+      "discountPrice": 6900,
+      "category": "Casual",
+      "gender": "Women",
+      "displayType": "Analog",
+      "strapColor": "Gold",
+      "caseWidth": "34mm",
+      "caseThickness": "8mm",
+      "stock": 19,
+      "rating": 4.4,
+      "reviews": 126,
+      "description": "Elegant women’s watch with gold-tone finish.",
+      "features": [
+        "Quartz",
+        "Elegant",
+        "Lightweight"
+      ],
+      "images": [
+        "uploads/watch54.jpg"
+      ],
+      "warranty": {
+        "type": "Manufacturer",
+        "duration": "2 Years"
+      },
+      "createdAt": "2026-03-28T10:00:00Z",
+      "waterResistance": "30m",
+      "caseAndBezelMaterial": "Stainless steel case and bezel",
+      "weight": "94g",
+      "countryOfOrigin": "India",
+      "bandMaterial": "Stainless Steel",
+      "powerSupply": "Battery",
+      "batteryLife": "2 Years"
+    },
+    {
+      "_id": "55",
+      "name": "Seiko Prospex Turtle",
+      "brand": "Seiko",
+      "price": 52000,
+      "discountPrice": 49000,
+      "category": "Sports",
+      "gender": "Men",
+      "displayType": "Analog",
+      "strapColor": "Black",
+      "caseWidth": "45mm",
+      "caseThickness": "14mm",
+      "stock": 7,
+      "rating": 4.8,
+      "reviews": 134,
+      "description": "Popular professional diver watch with robust construction.",
+      "features": [
+        "Automatic",
+        "Water Resistant",
+        "Lumibrite"
+      ],
+      "images": [
+        "uploads/watch55.jpg"
+      ],
+      "warranty": {
+        "type": "Brand",
+        "duration": "3 Years"
+      },
+      "createdAt": "2026-03-28T10:00:00Z",
+      "waterResistance": "200m",
+      "caseAndBezelMaterial": "Stainless steel case and bezel",
+      "weight": "150g",
+      "countryOfOrigin": "Japan",
+      "bandMaterial": "Silicone",
+      "powerSupply": "Automatic",
+      "batteryLife": "N/A"
+    },
+    {
+      "_id": "56",
+      "name": "Timex Expedition Scout",
+      "brand": "Timex",
+      "price": 6500,
+      "discountPrice": 5900,
+      "category": "Sports",
+      "gender": "Men",
+      "displayType": "Analog",
+      "strapColor": "Brown",
+      "caseWidth": "40mm",
+      "caseThickness": "10mm",
+      "stock": 24,
+      "rating": 4.4,
+      "reviews": 188,
+      "description": "Field-style watch built for rugged outdoor use.",
+      "features": [
+        "Indiglo",
+        "Durable",
+        "Quartz"
+      ],
+      "images": [
+        "uploads/watch56.jpg"
+      ],
+      "warranty": {
+        "type": "Brand",
+        "duration": "1 Year"
+      },
+      "createdAt": "2026-03-28T10:00:00Z",
+      "waterResistance": "100m",
+      "caseAndBezelMaterial": "Stainless steel case and bezel",
+      "weight": "54g",
+      "countryOfOrigin": "USA",
+      "bandMaterial": "Silicone",
+      "powerSupply": "Battery",
+      "batteryLife": "2 Years"
+    },
+    {
+      "_id": "57",
+      "name": "Citizen Eco Drive Blue",
+      "brand": "Citizen",
+      "price": 24000,
+      "discountPrice": 22000,
+      "category": "Luxury",
+      "gender": "Men",
+      "displayType": "Analog",
+      "strapColor": "Silver",
+      "caseWidth": "42mm",
+      "caseThickness": "11mm",
+      "stock": 11,
+      "rating": 4.7,
+      "reviews": 142,
+      "description": "Solar-powered analog watch with premium blue dial.",
+      "features": [
+        "Eco Drive",
+        "Water Resistant",
+        "Date Display"
+      ],
+      "images": [
+        "uploads/watch57.jpg"
+      ],
+      "warranty": {
+        "type": "Manufacturer",
+        "duration": "5 Years"
+      },
+      "createdAt": "2026-03-28T10:00:00Z",
+      "waterResistance": "100m",
+      "caseAndBezelMaterial": "Stainless steel case and bezel",
+      "weight": "131g",
+      "countryOfOrigin": "Japan",
+      "bandMaterial": "Stainless Steel",
+      "powerSupply": "Solar",
+      "batteryLife": "6-12 Months Power Reserve"
+    },
+    {
+      "_id": "58",
+      "name": "Daniel Wellington Iconic Link",
+      "brand": "DW",
+      "price": 11000,
+      "discountPrice": 9800,
+      "category": "Casual",
+      "gender": "Unisex",
+      "displayType": "Analog",
+      "strapColor": "Rose Gold",
+      "caseWidth": "40mm",
+      "caseThickness": "8mm",
+      "stock": 17,
+      "rating": 4.3,
+      "reviews": 104,
+      "description": "Minimal design with premium mesh strap styling.",
+      "features": [
+        "Slim",
+        "Quartz",
+        "Minimal"
+      ],
+      "images": [
+        "uploads/watch58.jpg"
+      ],
+      "warranty": {
+        "type": "Brand",
+        "duration": "2 Years"
+      },
+      "createdAt": "2026-03-28T10:00:00Z",
+      "waterResistance": "30m",
+      "caseAndBezelMaterial": "Stainless steel case and bezel",
+      "weight": "115g",
+      "countryOfOrigin": "Sweden",
+      "bandMaterial": "Stainless Steel Mesh",
+      "powerSupply": "Battery",
+      "batteryLife": "2 Years"
+    },
+    {
+      "_id": "59",
+      "name": "Apple Watch Ultra",
+      "brand": "Apple",
+      "price": 89000,
+      "discountPrice": 85000,
+      "category": "Smart",
+      "gender": "Unisex",
+      "displayType": "Digital",
+      "strapColor": "Orange",
+      "caseWidth": "49mm",
+      "caseThickness": "14mm",
+      "stock": 10,
+      "rating": 4.9,
+      "reviews": 350,
+      "description": "Rugged premium smartwatch for adventure and fitness tracking.",
+      "features": [
+        "GPS",
+        "Heart Rate",
+        "Bluetooth"
+      ],
+      "images": [
+        "uploads/watch59.jpg"
+      ],
+      "warranty": {
+        "type": "Brand",
+        "duration": "1 Year"
+      },
+      "createdAt": "2026-03-28T10:00:00Z",
+      "waterResistance": "50m / 5 ATM",
+      "caseAndBezelMaterial": "Aluminum case with ceramic and sapphire crystal back",
+      "weight": "82g",
+      "countryOfOrigin": "USA",
+      "bandMaterial": "Silicone",
+      "powerSupply": "Rechargeable Battery",
+      "batteryLife": "18-36 Hours"
+    },
+    {
+      "_id": "60",
+      "name": "Samsung Galaxy Watch Classic",
+      "brand": "Samsung",
+      "price": 34000,
+      "discountPrice": 31500,
+      "category": "Smart",
+      "gender": "Unisex",
+      "displayType": "Digital",
+      "strapColor": "Black",
+      "caseWidth": "46mm",
+      "caseThickness": "11mm",
+      "stock": 18,
+      "rating": 4.6,
+      "reviews": 248,
+      "description": "Classic rotating bezel smartwatch with premium build.",
+      "features": [
+        "Bluetooth",
+        "GPS",
+        "Fitness"
+      ],
+      "images": [
+        "uploads/watch60.jpg"
+      ],
+      "warranty": {
+        "type": "Brand",
+        "duration": "1 Year"
+      },
+      "createdAt": "2026-03-28T10:00:00Z",
+      "waterResistance": "50m / 5 ATM",
+      "caseAndBezelMaterial": "Aluminum case with stainless steel bezel",
+      "weight": "51g",
+      "countryOfOrigin": "South Korea",
+      "bandMaterial": "Silicone",
+      "powerSupply": "Rechargeable Battery",
+      "batteryLife": "1-2 Days"
+    },
+    {
+      "_id": "61",
+      "name": "Titan Octane Chronograph",
+      "brand": "Titan",
+      "price": 14500,
+      "discountPrice": 12900,
+      "category": "Sports",
+      "gender": "Men",
+      "displayType": "Analog",
+      "strapColor": "Silver",
+      "caseWidth": "44mm",
+      "caseThickness": "12mm",
+      "stock": 15,
+      "rating": 4.5,
+      "reviews": 136,
+      "description": "Sporty chronograph watch with bold masculine design.",
+      "features": [
+        "Chronograph",
+        "Quartz",
+        "Steel Strap"
+      ],
+      "images": [
+        "uploads/watch61.jpg"
+      ],
+      "warranty": {
+        "type": "Manufacturer",
+        "duration": "2 Years"
+      },
+      "createdAt": "2026-03-28T10:00:00Z",
+      "waterResistance": "100m",
+      "caseAndBezelMaterial": "Stainless steel case and bezel",
+      "weight": "140g",
+      "countryOfOrigin": "India",
+      "bandMaterial": "Stainless Steel",
+      "powerSupply": "Battery",
+      "batteryLife": "2 Years"
+    },
+    {
+      "_id": "62",
+      "name": "Casio A168 Vintage Gold",
+      "brand": "Casio",
+      "price": 5200,
+      "discountPrice": 4700,
+      "category": "Casual",
+      "gender": "Unisex",
+      "displayType": "Digital",
+      "strapColor": "Gold",
+      "caseWidth": "36mm",
+      "caseThickness": "9mm",
+      "stock": 31,
+      "rating": 4.6,
+      "reviews": 214,
+      "description": "Classic retro digital watch with gold-tone finish.",
+      "features": [
+        "Alarm",
+        "LED",
+        "Stopwatch"
+      ],
+      "images": [
+        "uploads/watch62.jpg"
+      ],
+      "warranty": {
+        "type": "Brand",
+        "duration": "1 Year"
+      },
+      "createdAt": "2026-03-28T10:00:00Z",
+      "waterResistance": "50m",
+      "caseAndBezelMaterial": "Stainless steel case and bezel",
+      "weight": "104g",
+      "countryOfOrigin": "Japan",
+      "bandMaterial": "Stainless Steel",
+      "powerSupply": "Battery",
+      "batteryLife": "5-10 Years"
+    },
+    {
+      "_id": "63",
+      "name": "Seiko 5 Field Green",
+      "brand": "Seiko",
+      "price": 21000,
+      "discountPrice": 19000,
+      "category": "Sports",
+      "gender": "Men",
+      "displayType": "Analog",
+      "strapColor": "Green",
+      "caseWidth": "40mm",
+      "caseThickness": "12mm",
+      "stock": 12,
+      "rating": 4.7,
+      "reviews": 121,
+      "description": "Military-inspired automatic field watch.",
+      "features": [
+        "Automatic",
+        "Day-Date",
+        "Durable"
+      ],
+      "images": [
+        "uploads/watch63.jpg"
+      ],
+      "warranty": {
+        "type": "Manufacturer",
+        "duration": "3 Years"
+      },
+      "createdAt": "2026-03-28T10:00:00Z",
+      "waterResistance": "50m",
+      "caseAndBezelMaterial": "Stainless steel case and bezel",
+      "weight": "57g",
+      "countryOfOrigin": "Japan",
+      "bandMaterial": "Silicone",
+      "powerSupply": "Automatic",
+      "batteryLife": "N/A"
+    },
+    {
+      "_id": "64",
+      "name": "Fastrack Stunners Pink",
+      "brand": "Fastrack",
+      "price": 2900,
+      "discountPrice": 2500,
+      "category": "Casual",
+      "gender": "Women",
+      "displayType": "Analog",
+      "strapColor": "Pink",
+      "caseWidth": "35mm",
+      "caseThickness": "8mm",
+      "stock": 27,
+      "rating": 4.2,
+      "reviews": 97,
+      "description": "Trendy women’s analog watch with youthful design.",
+      "features": [
+        "Quartz",
+        "Stylish",
+        "Lightweight"
+      ],
+      "images": [
+        "uploads/watch64.jpg"
+      ],
+      "warranty": {
+        "type": "Brand",
+        "duration": "1 Year"
+      },
+      "createdAt": "2026-03-28T10:00:00Z",
+      "waterResistance": "30m",
+      "caseAndBezelMaterial": "Stainless steel case and bezel",
+      "weight": "41g",
+      "countryOfOrigin": "India",
+      "bandMaterial": "Leather",
+      "powerSupply": "Battery",
+      "batteryLife": "2 Years"
+    },
+    {
+      "_id": "65",
+      "name": "Citizen Tsuyosa Yellow Dial",
+      "brand": "Citizen",
+      "price": 36000,
+      "discountPrice": 33500,
+      "category": "Luxury",
+      "gender": "Men",
+      "displayType": "Analog",
+      "strapColor": "Silver",
+      "caseWidth": "40mm",
+      "caseThickness": "11mm",
+      "stock": 8,
+      "rating": 4.8,
+      "reviews": 88,
+      "description": "Modern automatic luxury watch with vibrant yellow dial.",
+      "features": [
+        "Automatic",
+        "Date Display",
+        "Sapphire Glass"
+      ],
+      "images": [
+        "uploads/watch65.jpg"
+      ],
+      "warranty": {
+        "type": "Manufacturer",
+        "duration": "5 Years"
+      },
+      "createdAt": "2026-03-28T10:00:00Z",
+      "waterResistance": "100m",
+      "caseAndBezelMaterial": "Stainless steel case and bezel",
+      "weight": "124g",
+      "countryOfOrigin": "Japan",
+      "bandMaterial": "Stainless Steel",
+      "powerSupply": "Automatic",
+      "batteryLife": "N/A"
+    },
+    {
+      "_id": "66",
+      "name": "Noise ColorFit Pulse",
+      "brand": "Noise",
+      "price": 4200,
+      "discountPrice": 3600,
+      "category": "Smart",
+      "gender": "Unisex",
+      "displayType": "Digital",
+      "strapColor": "Blue",
+      "caseWidth": "42mm",
+      "caseThickness": "10mm",
+      "stock": 46,
+      "rating": 4.3,
+      "reviews": 275,
+      "description": "Affordable smartwatch with call and health tracking features.",
+      "features": [
+        "Bluetooth",
+        "Heart Rate",
+        "Touchscreen"
+      ],
+      "images": [
+        "uploads/watch66.jpg"
+      ],
+      "warranty": {
+        "type": "Brand",
+        "duration": "1 Year"
+      },
+      "createdAt": "2026-03-28T10:00:00Z",
+      "waterResistance": "IP68 / 3 ATM",
+      "caseAndBezelMaterial": "Polycarbonate case and metal-finish bezel",
+      "weight": "41g",
+      "countryOfOrigin": "India",
+      "bandMaterial": "Silicone",
+      "powerSupply": "Rechargeable Battery",
+      "batteryLife": "3-7 Days"
+    },
+    {
+      "_id": "67",
+      "name": "Boat Lunar Connect",
+      "brand": "Boat",
+      "price": 4800,
+      "discountPrice": 4200,
+      "category": "Smart",
+      "gender": "Unisex",
+      "displayType": "Digital",
+      "strapColor": "Gray",
+      "caseWidth": "43mm",
+      "caseThickness": "10mm",
+      "stock": 52,
+      "rating": 4.2,
+      "reviews": 231,
+      "description": "Feature-rich smartwatch with modern design.",
+      "features": [
+        "Bluetooth Calling",
+        "Fitness",
+        "Touchscreen"
+      ],
+      "images": [
+        "uploads/watch67.jpg"
+      ],
+      "warranty": {
+        "type": "Brand",
+        "duration": "1 Year"
+      },
+      "createdAt": "2026-03-28T10:00:00Z",
+      "waterResistance": "IP68 / 3 ATM",
+      "caseAndBezelMaterial": "Polycarbonate case and metal-finish bezel",
+      "weight": "42g",
+      "countryOfOrigin": "India",
+      "bandMaterial": "Silicone",
+      "powerSupply": "Rechargeable Battery",
+      "batteryLife": "3-7 Days"
+    },
+    {
+      "_id": "68",
+      "name": "Diesel Griffed Chrono",
+      "brand": "Diesel",
+      "price": 22500,
+      "discountPrice": 20500,
+      "category": "Luxury",
+      "gender": "Men",
+      "displayType": "Analog",
+      "strapColor": "Gunmetal",
+      "caseWidth": "48mm",
+      "caseThickness": "13mm",
+      "stock": 6,
+      "rating": 4.5,
+      "reviews": 79,
+      "description": "Oversized designer watch with industrial-inspired styling.",
+      "features": [
+        "Chronograph",
+        "Quartz",
+        "Steel Strap"
+      ],
+      "images": [
+        "uploads/watch68.jpg"
+      ],
+      "warranty": {
+        "type": "Manufacturer",
+        "duration": "2 Years"
+      },
+      "createdAt": "2026-03-28T10:00:00Z",
+      "waterResistance": "100m",
+      "caseAndBezelMaterial": "Stainless steel case and bezel",
+      "weight": "157g",
+      "countryOfOrigin": "Italy",
+      "bandMaterial": "Stainless Steel",
+      "powerSupply": "Battery",
+      "batteryLife": "2 Years"
+    },
+    {
+      "_id": "69",
+      "name": "Michael Kors Runway",
+      "brand": "MK",
+      "price": 24500,
+      "discountPrice": 22000,
+      "category": "Luxury",
+      "gender": "Women",
+      "displayType": "Analog",
+      "strapColor": "Rose Gold",
+      "caseWidth": "38mm",
+      "caseThickness": "10mm",
+      "stock": 9,
+      "rating": 4.6,
+      "reviews": 118,
+      "description": "Elegant fashion watch with polished rose gold finish.",
+      "features": [
+        "Quartz",
+        "Elegant",
+        "Designer Style"
+      ],
+      "images": [
+        "uploads/watch69.jpg"
+      ],
+      "warranty": {
+        "type": "Brand",
+        "duration": "2 Years"
+      },
+      "createdAt": "2026-03-28T10:00:00Z",
+      "waterResistance": "50m",
+      "caseAndBezelMaterial": "Stainless steel case and bezel",
+      "weight": "114g",
+      "countryOfOrigin": "USA",
+      "bandMaterial": "Stainless Steel",
+      "powerSupply": "Battery",
+      "batteryLife": "2 Years"
+    },
+    {
+      "_id": "70",
+      "name": "Orient Kamasu Red Dial",
+      "brand": "Orient",
+      "price": 29000,
+      "discountPrice": 26500,
+      "category": "Sports",
+      "gender": "Men",
+      "displayType": "Analog",
+      "strapColor": "Silver",
+      "caseWidth": "42mm",
+      "caseThickness": "13mm",
+      "stock": 8,
+      "rating": 4.8,
+      "reviews": 102,
+      "description": "Automatic diver watch with eye-catching red dial.",
+      "features": [
+        "Automatic",
+        "Water Resistant",
+        "Sapphire Glass"
+      ],
+      "images": [
+        "uploads/watch70.jpg"
+      ],
+      "warranty": {
+        "type": "Brand",
+        "duration": "3 Years"
+      },
+      "createdAt": "2026-03-28T10:00:00Z",
+      "waterResistance": "200m",
+      "caseAndBezelMaterial": "Stainless steel case and bezel",
+      "weight": "136g",
+      "countryOfOrigin": "Japan",
+      "bandMaterial": "Stainless Steel",
+      "powerSupply": "Automatic",
+      "batteryLife": "N/A"
+    },
+    {
+      "_id": "71",
+      "name": "Hamilton Khaki Aviation",
+      "brand": "Hamilton",
+      "price": 72000,
+      "discountPrice": 68000,
+      "category": "Luxury",
+      "gender": "Men",
+      "displayType": "Analog",
+      "strapColor": "Brown",
+      "caseWidth": "42mm",
+      "caseThickness": "12mm",
+      "stock": 5,
+      "rating": 4.8,
+      "reviews": 69,
+      "description": "Pilot-style automatic watch with premium craftsmanship.",
+      "features": [
+        "Automatic",
+        "Leather Strap",
+        "Sapphire Glass"
+      ],
+      "images": [
+        "uploads/watch71.jpg"
+      ],
+      "warranty": {
+        "type": "Manufacturer",
+        "duration": "5 Years"
+      },
+      "createdAt": "2026-03-28T10:00:00Z",
+      "waterResistance": "100m",
+      "caseAndBezelMaterial": "Stainless steel case and bezel",
+      "weight": "60g",
+      "countryOfOrigin": "Switzerland",
+      "bandMaterial": "Leather",
+      "powerSupply": "Automatic",
+      "batteryLife": "N/A"
+    },
+    {
+      "_id": "72",
+      "name": "Garmin Instinct Rugged",
+      "brand": "Garmin",
+      "price": 31000,
+      "discountPrice": 28500,
+      "category": "Sports",
+      "gender": "Unisex",
+      "displayType": "Digital",
+      "strapColor": "Black",
+      "caseWidth": "45mm",
+      "caseThickness": "13mm",
+      "stock": 14,
+      "rating": 4.7,
+      "reviews": 192,
+      "description": "Rugged GPS smartwatch designed for outdoor performance.",
+      "features": [
+        "GPS",
+        "Heart Rate",
+        "Military Grade"
+      ],
+      "images": [
+        "uploads/watch72.jpg"
+      ],
+      "warranty": {
+        "type": "Brand",
+        "duration": "2 Years"
+      },
+      "createdAt": "2026-03-28T10:00:00Z",
+      "waterResistance": "100m",
+      "caseAndBezelMaterial": "Fiber-reinforced polymer case and bezel",
+      "weight": "65g",
+      "countryOfOrigin": "USA",
+      "bandMaterial": "Silicone",
+      "powerSupply": "Rechargeable Battery",
+      "batteryLife": "7-14 Days"
+    },
+    {
+      "_id": "73",
+      "name": "Skagen Jorn Blue Mesh",
+      "brand": "Skagen",
+      "price": 12500,
+      "discountPrice": 10900,
+      "category": "Casual",
+      "gender": "Men",
+      "displayType": "Analog",
+      "strapColor": "Blue",
+      "caseWidth": "41mm",
+      "caseThickness": "8mm",
+      "stock": 16,
+      "rating": 4.4,
+      "reviews": 93,
+      "description": "Modern minimalist watch with mesh strap styling.",
+      "features": [
+        "Slim",
+        "Quartz",
+        "Minimal Design"
+      ],
+      "images": [
+        "uploads/watch73.jpg"
+      ],
+      "warranty": {
+        "type": "Brand",
+        "duration": "2 Years"
+      },
+      "createdAt": "2026-03-28T10:00:00Z",
+      "waterResistance": "30m",
+      "caseAndBezelMaterial": "Stainless steel case with slim stainless steel bezel",
+      "weight": "52g",
+      "countryOfOrigin": "Denmark",
+      "bandMaterial": "Stainless Steel Mesh",
+      "powerSupply": "Battery",
+      "batteryLife": "2 Years"
+    },
+    {
+      "_id": "74",
+      "name": "Tommy Hilfiger Blue Sport",
+      "brand": "Tommy",
+      "price": 13500,
+      "discountPrice": 11800,
+      "category": "Casual",
+      "gender": "Men",
+      "displayType": "Analog",
+      "strapColor": "Blue",
+      "caseWidth": "43mm",
+      "caseThickness": "10mm",
+      "stock": 13,
+      "rating": 4.4,
+      "reviews": 101,
+      "description": "Sporty branded watch with modern blue accents.",
+      "features": [
+        "Quartz",
+        "Durable",
+        "Water Resistant"
+      ],
+      "images": [
+        "uploads/watch74.jpg"
+      ],
+      "warranty": {
+        "type": "Brand",
+        "duration": "2 Years"
+      },
+      "createdAt": "2026-03-28T10:00:00Z",
+      "waterResistance": "50m",
+      "caseAndBezelMaterial": "Stainless steel case and bezel",
+      "weight": "59g",
+      "countryOfOrigin": "USA",
+      "bandMaterial": "Leather",
+      "powerSupply": "Battery",
+      "batteryLife": "2 Years"
+    },
+    {
+      "_id": "75",
+      "name": "Police Vigor Black",
+      "brand": "Police",
+      "price": 15500,
+      "discountPrice": 13800,
+      "category": "Casual",
+      "gender": "Men",
+      "displayType": "Analog",
+      "strapColor": "Black",
+      "caseWidth": "45mm",
+      "caseThickness": "11mm",
+      "stock": 11,
+      "rating": 4.3,
+      "reviews": 84,
+      "description": "Statement-making black watch with bold dial design.",
+      "features": [
+        "Quartz",
+        "Stylish",
+        "Durable"
+      ],
+      "images": [
+        "uploads/watch75.jpg"
+      ],
+      "warranty": {
+        "type": "Brand",
+        "duration": "2 Years"
+      },
+      "createdAt": "2026-03-28T10:00:00Z",
+      "waterResistance": "50m",
+      "caseAndBezelMaterial": "Stainless steel case and bezel",
+      "weight": "64g",
+      "countryOfOrigin": "Italy",
+      "bandMaterial": "Leather",
+      "powerSupply": "Battery",
+      "batteryLife": "2 Years"
+    },
+    {
+      "_id": "76",
+      "name": "Guess Frontier Silver",
+      "brand": "Guess",
+      "price": 17500,
+      "discountPrice": 15800,
+      "category": "Luxury",
+      "gender": "Men",
+      "displayType": "Analog",
+      "strapColor": "Silver",
+      "caseWidth": "44mm",
+      "caseThickness": "11mm",
+      "stock": 10,
+      "rating": 4.4,
+      "reviews": 91,
+      "description": "Modern fashion watch with silver-tone bracelet and bold dial.",
+      "features": [
+        "Quartz",
+        "Stylish",
+        "Water Resistant"
+      ],
+      "images": [
+        "uploads/watch76.jpg"
+      ],
+      "warranty": {
+        "type": "Brand",
+        "duration": "2 Years"
+      },
+      "createdAt": "2026-03-28T10:00:00Z",
+      "waterResistance": "50m",
+      "caseAndBezelMaterial": "Stainless steel case and bezel",
+      "weight": "138g",
+      "countryOfOrigin": "USA",
+      "bandMaterial": "Stainless Steel",
+      "powerSupply": "Battery",
+      "batteryLife": "2 Years"
+    },
+    {
+      "_id": "77",
+      "name": "Emporio Armani Renato",
+      "brand": "Armani",
+      "price": 29500,
+      "discountPrice": 26800,
+      "category": "Luxury",
+      "gender": "Men",
+      "displayType": "Analog",
+      "strapColor": "Brown",
+      "caseWidth": "43mm",
+      "caseThickness": "10mm",
+      "stock": 8,
+      "rating": 4.6,
+      "reviews": 97,
+      "description": "Premium designer watch with classic brown leather strap.",
+      "features": [
+        "Quartz",
+        "Leather Strap",
+        "Elegant"
+      ],
+      "images": [
+        "uploads/watch77.jpg"
+      ],
+      "warranty": {
+        "type": "Manufacturer",
+        "duration": "2 Years"
+      },
+      "createdAt": "2026-03-28T10:00:00Z",
+      "waterResistance": "50m",
+      "caseAndBezelMaterial": "Stainless steel case and bezel",
+      "weight": "59g",
+      "countryOfOrigin": "Italy",
+      "bandMaterial": "Leather",
+      "powerSupply": "Battery",
+      "batteryLife": "2 Years"
+    },
+    {
+      "_id": "78",
+      "name": "Daniel Wellington Bristol",
+      "brand": "DW",
+      "price": 9800,
+      "discountPrice": 8600,
+      "category": "Casual",
+      "gender": "Men",
+      "displayType": "Analog",
+      "strapColor": "Brown",
+      "caseWidth": "40mm",
+      "caseThickness": "7mm",
+      "stock": 18,
+      "rating": 4.3,
+      "reviews": 109,
+      "description": "Minimal everyday watch with a refined leather finish.",
+      "features": [
+        "Slim",
+        "Quartz",
+        "Minimal Design"
+      ],
+      "images": [
+        "uploads/watch78.jpg"
+      ],
+      "warranty": {
+        "type": "Brand",
+        "duration": "2 Years"
+      },
+      "createdAt": "2026-03-28T10:00:00Z",
+      "waterResistance": "30m",
+      "caseAndBezelMaterial": "Stainless steel case with slim stainless steel bezel",
+      "weight": "49g",
+      "countryOfOrigin": "Sweden",
+      "bandMaterial": "Leather",
+      "powerSupply": "Battery",
+      "batteryLife": "2 Years"
+    },
+    {
+      "_id": "79",
+      "name": "Boat Enigma Smart",
+      "brand": "Boat",
+      "price": 5200,
+      "discountPrice": 4500,
+      "category": "Smart",
+      "gender": "Unisex",
+      "displayType": "Digital",
+      "strapColor": "Black",
+      "caseWidth": "43mm",
+      "caseThickness": "10mm",
+      "stock": 48,
+      "rating": 4.2,
+      "reviews": 244,
+      "description": "Affordable smartwatch with health and notification features.",
+      "features": [
+        "Bluetooth",
+        "Fitness Tracking",
+        "Touchscreen"
+      ],
+      "images": [
+        "uploads/watch79.jpg"
+      ],
+      "warranty": {
+        "type": "Brand",
+        "duration": "1 Year"
+      },
+      "createdAt": "2026-03-28T10:00:00Z",
+      "waterResistance": "IP68 / 3 ATM",
+      "caseAndBezelMaterial": "Polycarbonate case and metal-finish bezel",
+      "weight": "42g",
+      "countryOfOrigin": "India",
+      "bandMaterial": "Silicone",
+      "powerSupply": "Rechargeable Battery",
+      "batteryLife": "3-7 Days"
+    },
+    {
+      "_id": "80",
+      "name": "NoiseFit Halo",
+      "brand": "Noise",
+      "price": 7500,
+      "discountPrice": 6800,
+      "category": "Smart",
+      "gender": "Unisex",
+      "displayType": "Digital",
+      "strapColor": "Gray",
+      "caseWidth": "44mm",
+      "caseThickness": "10mm",
+      "stock": 34,
+      "rating": 4.4,
+      "reviews": 221,
+      "description": "Round dial smartwatch with AMOLED display and premium feel.",
+      "features": [
+        "AMOLED",
+        "Bluetooth Calling",
+        "Heart Rate"
+      ],
+      "images": [
+        "uploads/watch80.jpg"
+      ],
+      "warranty": {
+        "type": "Brand",
+        "duration": "1 Year"
+      },
+      "createdAt": "2026-03-28T10:00:00Z",
+      "waterResistance": "IP68 / 3 ATM",
+      "caseAndBezelMaterial": "Polycarbonate case and metal-finish bezel",
+      "weight": "44g",
+      "countryOfOrigin": "India",
+      "bandMaterial": "Silicone",
+      "powerSupply": "Rechargeable Battery",
+      "batteryLife": "3-7 Days"
+    },
+    {
+      "_id": "81",
+      "name": "Casio Pro Trek",
+      "brand": "Casio",
+      "price": 26500,
+      "discountPrice": 24000,
+      "category": "Sports",
+      "gender": "Men",
+      "displayType": "Digital",
+      "strapColor": "Green",
+      "caseWidth": "47mm",
+      "caseThickness": "13mm",
+      "stock": 9,
+      "rating": 4.7,
+      "reviews": 132,
+      "description": "Outdoor adventure watch with rugged digital functionality.",
+      "features": [
+        "Altimeter",
+        "Compass",
+        "Water Resistant"
+      ],
+      "images": [
+        "uploads/watch81.jpg"
+      ],
+      "warranty": {
+        "type": "Brand",
+        "duration": "2 Years"
+      },
+      "createdAt": "2026-03-28T10:00:00Z",
+      "waterResistance": "100m",
+      "caseAndBezelMaterial": "Resin case and bezel",
+      "weight": "66g",
+      "countryOfOrigin": "Japan",
+      "bandMaterial": "Resin",
+      "powerSupply": "Battery",
+      "batteryLife": "5-10 Years"
+    },
+    {
+      "_id": "82",
+      "name": "Titan Purple Grace",
+      "brand": "Titan",
+      "price": 7200,
+      "discountPrice": 6500,
+      "category": "Casual",
+      "gender": "Women",
+      "displayType": "Analog",
+      "strapColor": "Purple",
+      "caseWidth": "33mm",
+      "caseThickness": "8mm",
+      "stock": 20,
+      "rating": 4.3,
+      "reviews": 88,
+      "description": "Elegant women’s watch with a subtle purple strap accent.",
+      "features": [
+        "Quartz",
+        "Lightweight",
+        "Elegant"
+      ],
+      "images": [
+        "uploads/watch82.jpg"
+      ],
+      "warranty": {
+        "type": "Manufacturer",
+        "duration": "2 Years"
+      },
+      "createdAt": "2026-03-28T10:00:00Z",
+      "waterResistance": "30m",
+      "caseAndBezelMaterial": "Stainless steel case and bezel",
+      "weight": "38g",
+      "countryOfOrigin": "India",
+      "bandMaterial": "Leather",
+      "powerSupply": "Battery",
+      "batteryLife": "2 Years"
+    },
+    {
+      "_id": "83",
+      "name": "Fossil Jacqueline Rose",
+      "brand": "Fossil",
+      "price": 13200,
+      "discountPrice": 11800,
+      "category": "Casual",
+      "gender": "Women",
+      "displayType": "Analog",
+      "strapColor": "Rose Gold",
+      "caseWidth": "36mm",
+      "caseThickness": "8mm",
+      "stock": 14,
+      "rating": 4.5,
+      "reviews": 116,
+      "description": "Elegant women’s fashion watch with clean minimalist styling.",
+      "features": [
+        "Quartz",
+        "Elegant",
+        "Slim Design"
+      ],
+      "images": [
+        "uploads/watch83.jpg"
+      ],
+      "warranty": {
+        "type": "Manufacturer",
+        "duration": "2 Years"
+      },
+      "createdAt": "2026-03-28T10:00:00Z",
+      "waterResistance": "30m",
+      "caseAndBezelMaterial": "Stainless steel case and bezel",
+      "weight": "101g",
+      "countryOfOrigin": "USA",
+      "bandMaterial": "Stainless Steel",
+      "powerSupply": "Battery",
+      "batteryLife": "2 Years"
+    },
+    {
+      "_id": "84",
+      "name": "Seiko Coutura Solar",
+      "brand": "Seiko",
+      "price": 34500,
+      "discountPrice": 32000,
+      "category": "Luxury",
+      "gender": "Men",
+      "displayType": "Analog",
+      "strapColor": "Silver",
+      "caseWidth": "44mm",
+      "caseThickness": "11mm",
+      "stock": 7,
+      "rating": 4.7,
+      "reviews": 99,
+      "description": "Sophisticated solar-powered dress watch with premium finish.",
+      "features": [
+        "Solar",
+        "Chronograph",
+        "Sapphire Glass"
+      ],
+      "images": [
+        "uploads/watch84.jpg"
+      ],
+      "warranty": {
+        "type": "Brand",
+        "duration": "3 Years"
+      },
+      "createdAt": "2026-03-28T10:00:00Z",
+      "waterResistance": "100m",
+      "caseAndBezelMaterial": "Stainless steel case and bezel",
+      "weight": "138g",
+      "countryOfOrigin": "Japan",
+      "bandMaterial": "Stainless Steel",
+      "powerSupply": "Solar",
+      "batteryLife": "6-12 Months Power Reserve"
+    },
+    {
+      "_id": "85",
+      "name": "Citizen Black Dial Eco",
+      "brand": "Citizen",
+      "price": 25500,
+      "discountPrice": 23200,
+      "category": "Luxury",
+      "gender": "Men",
+      "displayType": "Analog",
+      "strapColor": "Black",
+      "caseWidth": "42mm",
+      "caseThickness": "10mm",
+      "stock": 10,
+      "rating": 4.6,
+      "reviews": 103,
+      "description": "Elegant eco-drive watch with black dial and durable strap.",
+      "features": [
+        "Eco Drive",
+        "Date Display",
+        "Water Resistant"
+      ],
+      "images": [
+        "uploads/watch85.jpg"
+      ],
+      "warranty": {
+        "type": "Manufacturer",
+        "duration": "5 Years"
+      },
+      "createdAt": "2026-03-28T10:00:00Z",
+      "waterResistance": "100m",
+      "caseAndBezelMaterial": "Stainless steel case and bezel",
+      "weight": "57g",
+      "countryOfOrigin": "Japan",
+      "bandMaterial": "Leather",
+      "powerSupply": "Solar",
+      "batteryLife": "6-12 Months Power Reserve"
+    },
+    {
+      "_id": "86",
+      "name": "Timex Metropolitan Plus",
+      "brand": "Timex",
+      "price": 8900,
+      "discountPrice": 7900,
+      "category": "Casual",
+      "gender": "Men",
+      "displayType": "Analog",
+      "strapColor": "Blue",
+      "caseWidth": "40mm",
+      "caseThickness": "9mm",
+      "stock": 16,
+      "rating": 4.4,
+      "reviews": 95,
+      "description": "Smart-inspired analog watch with urban design aesthetics.",
+      "features": [
+        "Quartz",
+        "Stylish",
+        "Water Resistant"
+      ],
+      "images": [
+        "uploads/watch86.jpg"
+      ],
+      "warranty": {
+        "type": "Brand",
+        "duration": "1 Year"
+      },
+      "createdAt": "2026-03-28T10:00:00Z",
+      "waterResistance": "30m",
+      "caseAndBezelMaterial": "Stainless steel case and bezel",
+      "weight": "52g",
+      "countryOfOrigin": "USA",
+      "bandMaterial": "Leather",
+      "powerSupply": "Battery",
+      "batteryLife": "2 Years"
+    },
+    {
+      "_id": "87",
+      "name": "Garmin Fenix Sports",
+      "brand": "Garmin",
+      "price": 62000,
+      "discountPrice": 58500,
+      "category": "Sports",
+      "gender": "Unisex",
+      "displayType": "Digital",
+      "strapColor": "Black",
+      "caseWidth": "47mm",
+      "caseThickness": "14mm",
+      "stock": 6,
+      "rating": 4.8,
+      "reviews": 184,
+      "description": "High-performance multisport smartwatch for athletes and explorers.",
+      "features": [
+        "GPS",
+        "Heart Rate",
+        "Fitness Tracking"
+      ],
+      "images": [
+        "uploads/watch87.jpg"
+      ],
+      "warranty": {
+        "type": "Brand",
+        "duration": "2 Years"
+      },
+      "createdAt": "2026-03-28T10:00:00Z",
+      "waterResistance": "100m",
+      "caseAndBezelMaterial": "Fiber-reinforced polymer case and bezel",
+      "weight": "70g",
+      "countryOfOrigin": "USA",
+      "bandMaterial": "Silicone",
+      "powerSupply": "Rechargeable Battery",
+      "batteryLife": "7-14 Days"
+    },
+    {
+      "_id": "88",
+      "name": "Orient Symphony White",
+      "brand": "Orient",
+      "price": 21000,
+      "discountPrice": 19000,
+      "category": "Luxury",
+      "gender": "Men",
+      "displayType": "Analog",
+      "strapColor": "Silver",
+      "caseWidth": "41mm",
+      "caseThickness": "11mm",
+      "stock": 9,
+      "rating": 4.6,
+      "reviews": 90,
+      "description": "Classic automatic watch with white dial and dress styling.",
+      "features": [
+        "Automatic",
+        "Date Display",
+        "Elegant"
+      ],
+      "images": [
+        "uploads/watch88.jpg"
+      ],
+      "warranty": {
+        "type": "Brand",
+        "duration": "3 Years"
+      },
+      "createdAt": "2026-03-28T10:00:00Z",
+      "waterResistance": "100m",
+      "caseAndBezelMaterial": "Stainless steel case and bezel",
+      "weight": "127g",
+      "countryOfOrigin": "Japan",
+      "bandMaterial": "Stainless Steel",
+      "powerSupply": "Automatic",
+      "batteryLife": "N/A"
+    },
+    {
+      "_id": "89",
+      "name": "Hamilton Jazzmaster Viewmatic",
+      "brand": "Hamilton",
+      "price": 69000,
+      "discountPrice": 65500,
+      "category": "Luxury",
+      "gender": "Men",
+      "displayType": "Analog",
+      "strapColor": "Black",
+      "caseWidth": "40mm",
+      "caseThickness": "11mm",
+      "stock": 5,
+      "rating": 4.8,
+      "reviews": 72,
+      "description": "Swiss automatic dress watch with timeless craftsmanship.",
+      "features": [
+        "Automatic",
+        "Sapphire Glass",
+        "Leather Strap"
+      ],
+      "images": [
+        "uploads/watch89.jpg"
+      ],
+      "warranty": {
+        "type": "Manufacturer",
+        "duration": "5 Years"
+      },
+      "createdAt": "2026-03-28T10:00:00Z",
+      "waterResistance": "100m",
+      "caseAndBezelMaterial": "Stainless steel case and bezel",
+      "weight": "55g",
+      "countryOfOrigin": "Switzerland",
+      "bandMaterial": "Leather",
+      "powerSupply": "Automatic",
+      "batteryLife": "N/A"
+    },
+    {
+      "_id": "90",
+      "name": "Michael Kors Bradshaw",
+      "brand": "MK",
+      "price": 23800,
+      "discountPrice": 21500,
+      "category": "Luxury",
+      "gender": "Women",
+      "displayType": "Analog",
+      "strapColor": "Gold",
+      "caseWidth": "40mm",
+      "caseThickness": "10mm",
+      "stock": 8,
+      "rating": 4.6,
+      "reviews": 112,
+      "description": "Premium women’s fashion watch with polished gold styling.",
+      "features": [
+        "Quartz",
+        "Designer Style",
+        "Elegant"
+      ],
+      "images": [
+        "uploads/watch90.jpg"
+      ],
+      "warranty": {
+        "type": "Brand",
+        "duration": "2 Years"
+      },
+      "createdAt": "2026-03-28T10:00:00Z",
+      "waterResistance": "50m",
+      "caseAndBezelMaterial": "Stainless steel case and bezel",
+      "weight": "121g",
+      "countryOfOrigin": "USA",
+      "bandMaterial": "Stainless Steel",
+      "powerSupply": "Battery",
+      "batteryLife": "2 Years"
+    },
+    {
+      "_id": "91",
+      "name": "Apple Watch Nike Edition",
+      "brand": "Apple",
+      "price": 47000,
+      "discountPrice": 44500,
+      "category": "Smart",
+      "gender": "Unisex",
+      "displayType": "Digital",
+      "strapColor": "White",
+      "caseWidth": "45mm",
+      "caseThickness": "10mm",
+      "stock": 15,
+      "rating": 4.8,
+      "reviews": 276,
+      "description": "Fitness-focused smartwatch edition with sporty band design.",
+      "features": [
+        "GPS",
+        "Heart Rate",
+        "Bluetooth"
+      ],
+      "images": [
+        "uploads/watch91.jpg"
+      ],
+      "warranty": {
+        "type": "Brand",
+        "duration": "1 Year"
+      },
+      "createdAt": "2026-03-28T10:00:00Z",
+      "waterResistance": "50m / 5 ATM",
+      "caseAndBezelMaterial": "Aluminum case with ceramic and sapphire crystal back",
+      "weight": "52g",
+      "countryOfOrigin": "USA",
+      "bandMaterial": "Silicone",
+      "powerSupply": "Rechargeable Battery",
+      "batteryLife": "18-36 Hours"
+    },
+    {
+      "_id": "92",
+      "name": "Samsung Galaxy Active",
+      "brand": "Samsung",
+      "price": 22500,
+      "discountPrice": 20500,
+      "category": "Smart",
+      "gender": "Unisex",
+      "displayType": "Digital",
+      "strapColor": "Pink",
+      "caseWidth": "40mm",
+      "caseThickness": "10mm",
+      "stock": 21,
+      "rating": 4.5,
+      "reviews": 198,
+      "description": "Lightweight smartwatch designed for fitness and daily use.",
+      "features": [
+        "Fitness Tracking",
+        "Bluetooth",
+        "Touchscreen"
+      ],
+      "images": [
+        "uploads/watch92.jpg"
+      ],
+      "warranty": {
+        "type": "Brand",
+        "duration": "1 Year"
+      },
+      "createdAt": "2026-03-28T10:00:00Z",
+      "waterResistance": "50m / 5 ATM",
+      "caseAndBezelMaterial": "Aluminum case with stainless steel bezel",
+      "weight": "39g",
+      "countryOfOrigin": "South Korea",
+      "bandMaterial": "Silicone",
+      "powerSupply": "Rechargeable Battery",
+      "batteryLife": "1-2 Days"
+    },
+    {
+      "_id": "93",
+      "name": "Titan Maritime Blue",
+      "brand": "Titan",
+      "price": 11800,
+      "discountPrice": 10500,
+      "category": "Sports",
+      "gender": "Men",
+      "displayType": "Analog",
+      "strapColor": "Blue",
+      "caseWidth": "43mm",
+      "caseThickness": "11mm",
+      "stock": 13,
+      "rating": 4.4,
+      "reviews": 101,
+      "description": "Sport-inspired analog watch with blue maritime styling.",
+      "features": [
+        "Quartz",
+        "Durable",
+        "Water Resistant"
+      ],
+      "images": [
+        "uploads/watch93.jpg"
+      ],
+      "warranty": {
+        "type": "Manufacturer",
+        "duration": "2 Years"
+      },
+      "createdAt": "2026-03-28T10:00:00Z",
+      "waterResistance": "100m",
+      "caseAndBezelMaterial": "Stainless steel case and bezel",
+      "weight": "61g",
+      "countryOfOrigin": "India",
+      "bandMaterial": "Silicone",
+      "powerSupply": "Battery",
+      "batteryLife": "2 Years"
+    },
+    {
+      "_id": "94",
+      "name": "Fastrack Tees Black",
+      "brand": "Fastrack",
+      "price": 2600,
+      "discountPrice": 2200,
+      "category": "Casual",
+      "gender": "Men",
+      "displayType": "Analog",
+      "strapColor": "Black",
+      "caseWidth": "39mm",
+      "caseThickness": "8mm",
+      "stock": 33,
+      "rating": 4.1,
+      "reviews": 143,
+      "description": "Affordable casual watch with youthful black design.",
+      "features": [
+        "Quartz",
+        "Lightweight",
+        "Stylish"
+      ],
+      "images": [
+        "uploads/watch94.jpg"
+      ],
+      "warranty": {
+        "type": "Brand",
+        "duration": "1 Year"
+      },
+      "createdAt": "2026-03-28T10:00:00Z",
+      "waterResistance": "30m",
+      "caseAndBezelMaterial": "Stainless steel case and bezel",
+      "weight": "49g",
+      "countryOfOrigin": "India",
+      "bandMaterial": "Leather",
+      "powerSupply": "Battery",
+      "batteryLife": "2 Years"
+    },
+    {
+      "_id": "95",
+      "name": "Police Matrix Blue",
+      "brand": "Police",
+      "price": 16200,
+      "discountPrice": 14500,
+      "category": "Casual",
+      "gender": "Men",
+      "displayType": "Analog",
+      "strapColor": "Blue",
+      "caseWidth": "45mm",
+      "caseThickness": "11mm",
+      "stock": 10,
+      "rating": 4.3,
+      "reviews": 78,
+      "description": "Bold blue-accent watch with edgy modern appeal.",
+      "features": [
+        "Quartz",
+        "Durable",
+        "Stylish"
+      ],
+      "images": [
+        "uploads/watch95.jpg"
+      ],
+      "warranty": {
+        "type": "Brand",
+        "duration": "2 Years"
+      },
+      "createdAt": "2026-03-28T10:00:00Z",
+      "waterResistance": "50m",
+      "caseAndBezelMaterial": "Stainless steel case and bezel",
+      "weight": "64g",
+      "countryOfOrigin": "Italy",
+      "bandMaterial": "Leather",
+      "powerSupply": "Battery",
+      "batteryLife": "2 Years"
+    },
+    {
+      "_id": "96",
+      "name": "Tommy Hilfiger Gold Mesh",
+      "brand": "Tommy",
+      "price": 14200,
+      "discountPrice": 12600,
+      "category": "Casual",
+      "gender": "Women",
+      "displayType": "Analog",
+      "strapColor": "Gold",
+      "caseWidth": "36mm",
+      "caseThickness": "8mm",
+      "stock": 12,
+      "rating": 4.4,
+      "reviews": 86,
+      "description": "Elegant fashion watch with slim gold mesh bracelet.",
+      "features": [
+        "Quartz",
+        "Elegant",
+        "Slim Design"
+      ],
+      "images": [
+        "uploads/watch96.jpg"
+      ],
+      "warranty": {
+        "type": "Brand",
+        "duration": "2 Years"
+      },
+      "createdAt": "2026-03-28T10:00:00Z",
+      "waterResistance": "30m",
+      "caseAndBezelMaterial": "Stainless steel case and bezel",
+      "weight": "101g",
+      "countryOfOrigin": "USA",
+      "bandMaterial": "Stainless Steel Mesh",
+      "powerSupply": "Battery",
+      "batteryLife": "2 Years"
+    },
+    {
+      "_id": "97",
+      "name": "Skagen Freja Rose",
+      "brand": "Skagen",
+      "price": 10800,
+      "discountPrice": 9500,
+      "category": "Casual",
+      "gender": "Women",
+      "displayType": "Analog",
+      "strapColor": "Rose Gold",
+      "caseWidth": "34mm",
+      "caseThickness": "7mm",
+      "stock": 15,
+      "rating": 4.5,
+      "reviews": 94,
+      "description": "Elegant minimalist women’s watch with slim rose gold case.",
+      "features": [
+        "Minimal Design",
+        "Quartz",
+        "Lightweight"
+      ],
+      "images": [
+        "uploads/watch97.jpg"
+      ],
+      "warranty": {
+        "type": "Brand",
+        "duration": "2 Years"
+      },
+      "createdAt": "2026-03-28T10:00:00Z",
+      "waterResistance": "30m",
+      "caseAndBezelMaterial": "Stainless steel case and bezel",
+      "weight": "91g",
+      "countryOfOrigin": "Denmark",
+      "bandMaterial": "Stainless Steel",
+      "powerSupply": "Battery",
+      "batteryLife": "2 Years"
+    },
+    {
+      "_id": "98",
+      "name": "Guess Blaze Black",
+      "brand": "Guess",
+      "price": 18200,
+      "discountPrice": 16500,
+      "category": "Luxury",
+      "gender": "Men",
+      "displayType": "Analog",
+      "strapColor": "Black",
+      "caseWidth": "46mm",
+      "caseThickness": "12mm",
+      "stock": 8,
+      "rating": 4.4,
+      "reviews": 83,
+      "description": "Fashion-forward black watch with bold detailing.",
+      "features": [
+        "Quartz",
+        "Chronograph",
+        "Stylish"
+      ],
+      "images": [
+        "uploads/watch98.jpg"
+      ],
+      "warranty": {
+        "type": "Brand",
+        "duration": "2 Years"
+      },
+      "createdAt": "2026-03-28T10:00:00Z",
+      "waterResistance": "100m",
+      "caseAndBezelMaterial": "Stainless steel case and bezel",
+      "weight": "68g",
+      "countryOfOrigin": "USA",
+      "bandMaterial": "Leather",
+      "powerSupply": "Battery",
+      "batteryLife": "2 Years"
+    },
+    {
+      "_id": "99",
+      "name": "Diesel Black Mega Dial",
+      "brand": "Diesel",
+      "price": 24500,
+      "discountPrice": 22000,
+      "category": "Luxury",
+      "gender": "Men",
+      "displayType": "Analog",
+      "strapColor": "Black",
+      "caseWidth": "50mm",
+      "caseThickness": "14mm",
+      "stock": 6,
+      "rating": 4.5,
+      "reviews": 77,
+      "description": "Oversized designer watch with striking all-black styling.",
+      "features": [
+        "Quartz",
+        "Bold Design",
+        "Steel Strap"
+      ],
+      "images": [
+        "uploads/watch99.jpg"
+      ],
+      "warranty": {
+        "type": "Manufacturer",
+        "duration": "2 Years"
+      },
+      "createdAt": "2026-03-28T10:00:00Z",
+      "waterResistance": "50m",
+      "caseAndBezelMaterial": "Stainless steel case and bezel",
+      "weight": "167g",
+      "countryOfOrigin": "Italy",
+      "bandMaterial": "Stainless Steel",
+      "powerSupply": "Battery",
+      "batteryLife": "2 Years"
+    },
+    {
+      "_id": "100",
+      "name": "Orient Bambino Cream",
+      "brand": "Orient",
+      "price": 22500,
+      "discountPrice": 20500,
+      "category": "Luxury",
+      "gender": "Men",
+      "displayType": "Analog",
+      "strapColor": "Brown",
+      "caseWidth": "40mm",
+      "caseThickness": "12mm",
+      "stock": 9,
+      "rating": 4.7,
+      "reviews": 96,
+      "description": "Classic automatic dress watch with cream dial and leather strap.",
+      "features": [
+        "Automatic",
+        "Leather Strap",
+        "Elegant"
+      ],
+      "images": [
+        "uploads/watch100.jpg"
+      ],
+      "warranty": {
+        "type": "Brand",
+        "duration": "3 Years"
+      },
+      "createdAt": "2026-03-28T10:00:00Z",
+      "waterResistance": "100m",
+      "caseAndBezelMaterial": "Stainless steel case and bezel",
+      "weight": "57g",
+      "countryOfOrigin": "Japan",
+      "bandMaterial": "Leather",
+      "powerSupply": "Automatic",
+      "batteryLife": "N/A"
+    }
+  ]
+}
